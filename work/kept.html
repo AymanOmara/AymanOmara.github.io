@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kept — Ayman Omara</title>
+<meta name="description" content="Kept, a private clipboard manager for Mac and iPhone on the App Store, now growing to Windows and Android with end-to-end encrypted sending.">
+<meta property="og:title" content="Kept — case study by Ayman Omara">
+<meta property="og:description" content="Kept, a private clipboard manager for Mac and iPhone on the App Store, now growing to Windows and Android with end-to-end encrypted sending.">
+<meta property="og:image" content="https://aymanomara.github.io/assets/social-preview.png">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aymanomara.github.io/work/kept.html">
+<link rel="alternate" hreflang="en" href="https://aymanomara.github.io/work/kept.html">
+<link rel="alternate" hreflang="ar" href="https://aymanomara.github.io/ar/work/kept.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav aria-label="Main navigation">
+  <div class="wrap">
+    <a href="../" class="logo" aria-label="Ayman Omara home">Ayman Omara</a>
+    <div class="nav-actions">
+      <div class="links" id="links">
+        <a href="../#projects">Work</a>
+        <a href="../#about">About</a>
+        <a href="../#experience">Experience</a>
+        <a href="../ar/work/kept.html" class="lang-switch" lang="ar" hreflang="ar">العربية</a>
+        <a href="../#contact" class="nav-contact">Let's talk <span>↗</span></a>
+      </div>
+      <button class="icon-btn menu-btn" id="menu" aria-label="Open navigation" aria-controls="links" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<header class="case-hero">
+  <div class="wrap">
+    <a class="case-back" href="../#project-kept"><span aria-hidden="true">←</span> All work</a>
+    <div class="eyebrow">CASE STUDY · PRODUCT · SWIFT · KOTLIN · C#</div>
+    <h1>Your clipboard, on every device you use.</h1>
+    <p class="lead">Kept started as Clipy, a Mac-only clipboard manager. It is now a product on the App Store for Mac and iPhone, with a Windows beta, an Android app and a website, and it sends text, photos and files between your phone and your computer.</p>
+    <div class="case-facts"><div><b dir="ltr">4</b><span>Platforms: Mac, iPhone, Android, Windows</span></div><div><b dir="ltr">7</b><span>Languages, with RTL</span></div><div><b dir="ltr">~130k</b><span>Lines of Swift, Kotlin and C#</span></div><div><b dir="ltr">1,400+</b><span>Swift tests</span></div></div>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="wrap">
+    <figure class="case-screens-wrap" style="margin:0;--glow:#6b54e8">
+      <div class="case-screens"><div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/home.webp" alt="Kept for iPhone Home: pair a computer, send photos or files, and recent clips" width="600" height="1304" loading="lazy" decoding="async"></div></div><div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/history.webp" alt="Kept for iPhone History with search, filters and clips from Messages, Safari and Xcode" width="600" height="1304" loading="lazy" decoding="async"></div></div><div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/people.webp" alt="People screen with a connection request, family and contacts" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
+      <figcaption>The iPhone app: Home, History and People. Demo data.</figcaption>
+    </figure>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="case-body"><h2>The idea</h2><div><p>A computer remembers one thing you copied, and your phone does not see it. Kept keeps <strong>everything you copy</strong> ready to paste again, and moves it to the device you need it on.</p></div></div>
+    <div class="case-body"><h2>What I built</h2><div><ul><li><strong>Mac</strong>: a panel of cards that slides up from the bottom of the screen, search (also inside images and by meaning), pinboards, snippets with fill-in fields, a paste stack and paste rules.</li><li><strong>iPhone</strong>: history and snippets, a Kept keyboard, a share extension, widgets and Shortcuts actions.</li><li><strong>Sending</strong>: phones and computers link over local Wi‑Fi or the internet, encrypted end to end; screen mirroring over the same network.</li><li><strong>People and Family</strong>: connect by @username and send each other clips.</li><li><strong>Windows and Android</strong>: a native WPF app for Windows 11 and a native Kotlin app for Android.</li><li><strong>Behind it</strong>: a relay and account service on Cloudflare Workers, subscriptions, and the website.</li></ul></div></div>
+    <figure class="shot-frame" style="margin:80px 0"><img src="../assets/kept/panel.webp" alt="Kept panel on the Mac with cards for a message, a link, Swift code, a colour and an email address" width="1600" height="347" loading="lazy"><figcaption>The Mac panel, rendered from a Debug build with made-up history.</figcaption></figure>
+    <div class="case-body"><h2>Private by design</h2><div><div class="split"><div><p>History stays on your devices. Optional sync runs through your own private iCloud database, and sends are encrypted end to end. Passwords, one-time codes, card numbers and keys are detected and never synced, and you can choose apps whose copies are never saved.</p></div><figure class="shot-frame"><img src="../assets/kept/privacy.webp" alt="Kept privacy settings on the Mac with switches for one-time codes, card numbers, IBANs, API keys and tokens" width="720" height="540" loading="lazy"></figure></div></div></div>
+    <div class="case-body"><h2>Architecture</h2><div><div class="layers"><div class="layer"><code>Mac · iPhone · widgets · keyboard</code><span>SwiftUI and AppKit apps and extensions</span></div><div class="layer-arrow" aria-hidden="true">↓</div><div class="layer"><code>KeptKit</code><span>A shared Swift package: models, search, sensitive-data detection, iCloud sync and the phone-link protocol</span></div><div class="layer-arrow" aria-hidden="true">↓</div><div class="layer"><code>KeptAndroid · KeptWindows</code><span>Native Kotlin and C# clients speaking the same link protocol</span></div><div class="layer-arrow" aria-hidden="true">↓</div><div class="layer"><code>backend-worker</code><span>Accounts and the encrypted relay on Cloudflare Workers</span></div></div></div></div>
+    <div class="case-body"><h2>Where it stands</h2><div><p>Version 1.0 for Mac and iPhone is on the App Store. Accounts, internet sending, People, and the Android and Windows apps are the next release; the Windows build is available as a beta.</p></div></div>
+    <div class="case-body" id="download"><h2>Try it</h2><div><p style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px"><a class="btn primary" href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">View on the App Store ↗</a><a class="btn ghost" href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↗</a></p><p>Kept needs a paid plan; one purchase covers Mac and iPhone on the same Apple Account.</p></div></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap case-next">
+    <a href="../#projects"><span aria-hidden="true">←</span> Back to all work</a>
+    <a href="nca.html">Next: NCA <span aria-hidden="true">→</span></a>
+  </div>
+</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>
