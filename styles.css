@@ -1215,3 +1215,5 @@ html[lang="ar"] h2, html[lang="ar"] .introduction h2, html[lang="ar"] .contact-b
 .split { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; align-items: start; }
 .split .shot-frame { border-radius: 12px; }
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } .split .shot-frame { max-width: 320px; } }
+.case-video { background: #1c1c1e; }
+.case-video video { display: block; width: 100%; height: auto; border-radius: 4px 4px 0 0; }
