@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../redesign.css">
 </head>
 <body>
 
@@ -51,7 +52,6 @@
 </header>
 <section class="introduction" id="introduction">
   <div class="reading-width reveal">
-    <div class="eyebrow">مهندس تطبيقات جوال أول · القاهرة، مصر</div>
     <h2>أُطلق التطبيقات<br>التي يصعب إطلاقها.</h2>
     <p>تطبيقات حكومية تمر بمراجعات أمنية صارمة. تطبيق مالي كان عليه اجتياز اختبار اختراق. نظام موارد بشرية قديم لم يعد أحد قادرًا على صيانته، وتطبيق Xamarin ظل المتجر يرفضه. أنا أيمن، مهندس تطبيقات جوال أول بـ Flutter وأندرويد وiOS، أوصل تطبيقات كهذه حتى الإطلاق، بالعربية والإنجليزية، ومن اليمين إلى اليسار منذ اليوم الأول.</p>
     <div class="intro-actions"><a class="btn primary" href="#projects">استكشف أعمالي <span>↖</span></a><a class="btn ghost" href="../assets/Ayman-Omara-CV.pdf" download>تحميل السيرة الذاتية <span>↓</span></a></div>
@@ -61,184 +61,137 @@
   </div>
 </section>
 <section id="projects">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="eyebrow">01 / أعمال مختارة</div>
-      <h2>تطبيقات حكومية وتقنية مالية ومنتجات بنيتها.</h2>
-      <p class="lead">تطبيقات بنيتها لجهات حكومية وعملاء من القطاع الخاص. حين يكون المستودع عامًا تربط البطاقة بالشيفرة، وإلا فهي تصف العمل.</p>
-    </div>
-    <div class="filters reveal" id="filters">
-      <button class="filter active" data-f="all">الكل</button>
-      <button class="filter" data-f="gov">حكومي</button>
-      <button class="filter" data-f="flutter">Flutter</button>
-      <button class="filter" data-f="native">iOS / أندرويد أصلي</button>
-      <button class="filter" data-f="fullstack">متكامل (Full-stack)</button>
-    </div>
-    <div class="grid" id="grid">
-      <article class="proj reveal featured featured-gov" data-cat="gov flutter fullstack" id="project-nca">
-        <div class="project-art gov-art" aria-hidden="true"><span class="project-art-label">هندسة ضمن قيود صارمة.</span><span class="mock-note">نموذج توضيحي. واجهة العميل محمية باتفاقية عدم إفصاح.</span><div class="phone phone-art"><div class="phone-screen">
+  <div class="wrap work-head reveal"><h2>أعمال كان عليها اجتياز المراجعة.</h2><p class="lead">أربعة مشاريع بالتفصيل، ثم بقية ما أطلقته أو بنيته.</p></div>
+  <article class="feat feat-nca" id="project-nca"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">الهيئة الوطنية للأمن السيبراني (NCA)<span>السعودية · تطبيق حكومي · Flutter</span></p><h3>اختُبر التطبيق قبل أن توجد واجهته الخلفية.</h3><p>واجهة API وهمية بـ <bdi>.NET 8</bdi> تحاكي 33 نقطة نهاية من بيئة الإنتاج، فتمكّن فريق من ثمانية أشخاص من بناء الحضور والإجازات والزيارات واختبارها مبكرًا. كنت أكبر مساهم في الفريق.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">33</bdi></dd><dt>نقطة نهاية محاكاة</dt></div><div><dd><bdi dir="ltr">45%</bdi></dd><dt>من أكثر من 550 commit</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="../work/nca.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
+    <figure><div class="project-art gov-art" aria-hidden="true"><div class="phone phone-art"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">صباح الخير، سارة</div>
           <div class="ph-clock"><b>08:42</b><small>الأحد ١٤ ربيع الأول</small></div>
           <div class="ph-cta">تسجيل الحضور</div>
           <div class="ph-row"><i></i>طلب إجازة</div><div class="ph-row"><i></i>زيارة ميدانية</div><div class="ph-row"><i></i>كتالوج الخدمات</div>
-        </div></div><span class="project-art-bottom">NCA <b>FLUTTER / .NET</b></span></div>
-        <div class="proj-top"><div class="proj-ico">01 /</div></div>
-        <h3>الهيئة الوطنية للأمن السيبراني (NCA)</h3><div class="kind">السعودية · تطبيق حكومي · Flutter</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق للموظفين بالعربية أولًا للحضور والإجازات والزيارات وطلبات الخدمات، بينما كانت الواجهة الخلفية الفعلية لا تزال قيد التطوير.</dd></div><div><dt>مساهمتي</dt><dd>أكبر مساهم في فريق من ثمانية أشخاص (نحو 45% من أكثر من 550 commit). بنيت الميزات باستخدام Cubit وRetrofit وتسجيل الدخول عبر Microsoft Azure AD، إضافة إلى واجهة API وهمية بـ <bdi>.NET 8</bdi> تحاكي 33 نقطة نهاية من بيئة الإنتاج.</dd></div><div><dt>النتيجة</dt><dd>بنى الفريق مسارات الحضور والإجازات والزيارات والخدمات واختبرها قبل جاهزية الواجهة الخلفية الحقيقية.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">.NET 8</span><span class="tag">Azure AD</span><span class="tag">محاكاة API</span></div>
-        <a class="case-link" href="../work/nca.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal featured featured-hr" data-cat="flutter" id="project-felousy">
-        <div class="project-art hr-art" aria-hidden="true"><span class="project-art-label">استثمار آمن. تسليم متكامل.</span><span class="mock-note">نموذج توضيحي. واجهة العميل محمية باتفاقية عدم إفصاح.</span><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي. واجهة العميل محمية باتفاقية عدم إفصاح.</figcaption></figure>
+  </div></article>
+  <article class="feat feat-felousy" id="project-felousy"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">فلوسي (Felousy)<span>منصة استثمار ذكية · iOS وأندرويد</span></p><h3>عولجت كل ملاحظات اختبار الاختراق.</h3><p>تطبيق استثمار يضم التحقق الإلكتروني من الهوية والصناديق والمحفظة، مع تثبيت شهادات SSL وتشفير البيانات بـ AES-GCM وحماية وقت التشغيل. قدت التسليم كمطوّر رئيسي.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">580</bdi></dd><dt>اختبار وحدة</dt></div><div><dd><bdi dir="ltr">75</bdi></dd><dt>نقطة نهاية API</dt></div><div><dd><bdi dir="ltr">14</bdi></dd><dt>وحدة وظيفية</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="../work/felousy.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
+    <figure><div class="project-art hr-art" aria-hidden="true"><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">Portfolio value</div>
           <div class="ph-value"><b>EGP 248,300</b><small>▲ 4.2% this month</small></div>
           <svg class="ph-chart" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6" /><path class="fill" d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6 V40 H0Z" /></svg>
           <div class="ph-row"><i></i>Money market fund<em>+1.1%</em></div><div class="ph-row"><i></i>Equity fund<em>+6.8%</em></div><div class="ph-row"><i></i>Wallet<em>12,450</em></div>
-        </div></div><span class="project-art-bottom">Felousy <b>FINTECH / FLUTTER</b></span></div>
-        <div class="proj-top"><div class="proj-ico">02 /</div></div>
-        <h3>فلوسي (Felousy)</h3><div class="kind">منصة استثمار ذكية · iOS وأندرويد</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>رحلة آمنة على الجوال للتحقق الإلكتروني من الهوية (eKYC)، والاستثمار في الصناديق، وإدارة المحفظة، ومتابعة الاستثمارات.</dd></div><div><dt>مساهمتي</dt><dd>قدت التسليم كمطوّر رئيسي (نحو 80% من أكثر من 700 commit): 14 وحدة وظيفية، و75 نقطة نهاية API، وتثبيت شهادات SSL، وتشفير البيانات بـ AES-GCM، وحماية وقت التشغيل، وCI/CD.</dd></div><div><dt>النتيجة</dt><dd>عالجت جميع ملاحظات اختبار اختراق مستقل، مع 580 اختبار وحدة عبر طبقتي البيانات والمنطق.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC / Cubit</span><span class="tag">Clean Architecture</span><span class="tag">أمن التطبيقات</span><span class="tag">CI/CD</span><span class="tag">Firebase</span></div>
-        <a class="case-link" href="../work/felousy.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-
-      <article class="proj reveal with-art" data-cat="gov native" id="project-ncgr">
-        <div class="project-art art-mini art-sky" aria-hidden="true"><span class="project-art-label">لجان المشتريات على الجوال.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">اجتماع لجنة الفحص</div><div class="ph-title">مناقصة ٤٢١٧</div><div class="ph-badge">التصويت مفتوح</div><div class="ph-field">الأعضاء<b>٧</b></div><div class="ph-bar" style="--w:71%"><i></i></div><div class="ph-small">موافق ٥ من ٧</div><div class="ph-cta">تسجيل التصويت</div><div class="ph-row"><i></i>محضر الاجتماع</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">03 /</div></div>
-        <h3>اعتماد حكومي (NCGR)</h3><div class="kind">وزارة المالية السعودية · أندرويد</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق أندرويد للمركز الوطني لنظم الموارد الحكومية (NCGR) التابع لوزارة المالية السعودية، تدير فيه لجان المشتريات الاجتماعات، وتصوّت على القرارات، وتراجع طلبات التصعيد والتوصيات.</dd></div><div><dt>مساهمتي</dt><dd>مساهم أساسي (367 commit) في شيفرة معيارية بنمط MVI. بنيت قائمة القرارات، وتفاصيل الاجتماع (الأعضاء، والمحضر، والتصويت، والحضور)، والبحث والتصفية في الاجتماعات، وتفاصيل اللجان، من حالة الاستخدام إلى واجهة Compose.</dd></div><div><dt>النتيجة</dt><dd>أصلحت أكثر من 20 خطأ في الإنتاج، ووصلت إلى تغطية اختبارات وحدة بنسبة 90% باستخدام MockK.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">MVI</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov flutter" id="project-madar">
-        <div class="project-art art-mini art-violet" style="--tilt:5deg" aria-hidden="true"><span class="project-art-label">17 وحدة. معمارية واحدة.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي. واجهة العميل محمية باتفاقية عدم إفصاح.</figcaption></figure>
+  </div></article>
+  <article class="feat feat-madar" id="project-madar"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">مدار للخدمة الذاتية للموارد البشرية<span>موارد بشرية للمؤسسات · إعادة بناء بـ Flutter</span></p><h3>تطبيق موارد بشرية تعذّرت صيانته، أُعيد بناؤه من الصفر.</h3><p>قدت إعادة البناء بـ Flutter كمطوّر رئيسي: معمارية واحدة لكل الوحدات، بالعربية والإنجليزية، مع تسجيل الدخول بالبصمة وكشف كسر حماية الجهاز.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">100+</bdi></dd><dt>شاشة</dt></div><div><dd><bdi dir="ltr">157</bdi></dd><dt>نقطة نهاية API</dt></div><div><dd><bdi dir="ltr">17</bdi></dd><dt>وحدة</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="../work/madar.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
+    <figure><div class="project-art art-mini art-violet" style="--tilt:5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">مرحبًا، أحمد</div><div class="ph-title">خدماتي</div><div class="ph-grid"><div class="ph-tile"><i></i><span>الحضور</span></div><div class="ph-tile"><i></i><span>الإجازات</span></div><div class="ph-tile"><i></i><span>العمل الإضافي</span></div><div class="ph-tile"><i></i><span>المهام الرسمية</span></div></div><div class="ph-row"><i></i>طلباتي<em>٣</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">04 /</div></div>
-        <h3>مدار للخدمة الذاتية للموارد البشرية</h3><div class="kind">موارد بشرية للمؤسسات · إعادة بناء بـ Flutter</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>شيفرة موارد بشرية قديمة لم تعد قابلة للصيانة.</dd></div><div><dt>مساهمتي</dt><dd>قدت إعادة البناء كمطوّر رئيسي (نحو 85% من أكثر من 400 commit)، بحزم منفصلة common وdomain وdata وdi، وCubit لكل شاشة، وRetrofit.</dd></div><div><dt>النتيجة</dt><dd>صممت وبنيت 17 وحدة تضم أكثر من 100 شاشة و157 نقطة نهاية API، بالعربية والإنجليزية مع دعم RTL، وتسجيل الدخول بالبصمة، وكشف كسر حماية الجهاز.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC</span><span class="tag">Retrofit</span><span class="tag">get_it</span></div>
-        <a class="case-link" href="../work/madar.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov native" id="project-tourism">
-        <div class="project-art art-mini art-sand" aria-hidden="true"><span class="project-art-label">أكثر من 20 خدمة في تطبيق واحد.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+  </div></article>
+  <article class="feat feat-kept" id="project-kept"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">Kept<span>منتج · Mac · iPhone · أندرويد · Windows</span></p><h3>انسخ على جهاز، والصق على آخر.</h3><p>منتجي الخاص للحافظة: تطبيقات أصلية، وحزمة Swift مشتركة، وخدمة الحسابات والترحيل، والموقع. متاح على App Store للـ Mac والـ iPhone.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">4</bdi></dd><dt>منصات</dt></div><div><dd><bdi dir="ltr">7</bdi></dd><dt>لغات</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="work/kept.html">اقرأ دراسة الحالة <span aria-hidden="true">←</span></a><a href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">App Store ↖</a><a href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↖</a></div></div>
+    <figure><div class="project-art art-mini art-violet"><img class="mac-panel" src="../assets/kept/panel.webp" alt="لوحة Kept على الـ Mac" loading="lazy" decoding="async"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/kept/home.webp" alt="" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>لقطة حقيقية من التطبيق ببيانات تجريبية.</figcaption></figure>
+  </div></article>
+  <div class="wrap index">
+    <div class="index-head"><h2>مشاريع أخرى</h2><div class="filters" id="filters"><button class="filter active" data-f="all">الكل</button><button class="filter" data-f="gov">حكومي</button><button class="filter" data-f="flutter">Flutter</button><button class="filter" data-f="native">iOS / أندرويد أصلي</button><button class="filter" data-f="fullstack">متكامل (Full-stack)</button></div></div>
+    <div class="index-grid">
+      <div class="rows">
+        <details class="row" id="project-ncgr" data-cat="gov native"><summary><b>اعتماد حكومي (NCGR)</b><span>وزارة المالية السعودية · أندرويد</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sky" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
+          <div class="ph-greet">اجتماع لجنة الفحص</div><div class="ph-title">مناقصة ٤٢١٧</div><div class="ph-badge">التصويت مفتوح</div><div class="ph-field">الأعضاء<b>٧</b></div><div class="ph-bar" style="--w:71%"><i></i></div><div class="ph-small">موافق ٥ من ٧</div><div class="ph-cta">تسجيل التصويت</div><div class="ph-row"><i></i>محضر الاجتماع</div>
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق أندرويد للمركز الوطني لنظم الموارد الحكومية (NCGR) التابع لوزارة المالية السعودية، تدير فيه لجان المشتريات الاجتماعات، وتصوّت على القرارات، وتراجع طلبات التصعيد والتوصيات.</dd></div><div><dt>مساهمتي</dt><dd>مساهم أساسي (367 commit) في شيفرة معيارية بنمط MVI. بنيت قائمة القرارات، وتفاصيل الاجتماع (الأعضاء، والمحضر، والتصويت، والحضور)، والبحث والتصفية في الاجتماعات، وتفاصيل اللجان، من حالة الاستخدام إلى واجهة Compose.</dd></div><div><dt>النتيجة</dt><dd>أصلحت أكثر من 20 خطأ في الإنتاج، ووصلت إلى تغطية اختبارات وحدة بنسبة 90% باستخدام MockK.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">MVI</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span></div>
+          <div class="feat-links"></div></div></details>
+        <details class="row" id="project-tourism" data-cat="gov native"><summary><b>وزارة السياحة</b><span>حكومي سعودي · أندرويد · تطبيق موظفين شامل</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sand" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">رحلة اليوم</div><div class="ph-title">الحافلة ١٢</div><div class="ph-field">المحطة التالية<b>البوابة ٣</b></div><div class="ph-bar" style="--w:62%"><i></i></div><div class="ph-cta">تأكيد الركوب</div><div class="ph-row"><i></i>نقاطي<em>1,240</em></div><div class="ph-row"><i></i>العروض</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">05 /</div></div>
-        <h3>وزارة السياحة</h3><div class="kind">حكومي سعودي · أندرويد · تطبيق موظفين شامل</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق شامل للموظفين يجمع أكثر من 20 خدمة ذاتية في تطبيق أندرويد واحد، خلف تسجيل الدخول عبر Azure AD وحماية Microsoft Intune.</dd></div><div><dt>مساهمتي</dt><dd>بنيت ميزات كاملة عبر 150 commit: النقل بالحافلات (مسارا السائق والراكب وإدارة الرحلة المباشرة)، والتحفيز بالألعاب مع لوحات الصدارة والدعوات، والعروض مع التصفية والبحث، والاستئذانات. وتوليت رموز FCM ووضع الصيانة وإصلاحات المراجعة الأمنية.</dd></div><div><dt>النتيجة</dt><dd>في الإنتاج بنسخة Intune ونسخة عادية، ويُنشر عبر Fastlane.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Hilt</span><span class="tag">RxJava 3</span><span class="tag">Paging 3</span><span class="tag">Intune MAM</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov native" id="project-dga">
-        <div class="project-art art-mini art-mint" style="--tilt:-5deg" aria-hidden="true"><span class="project-art-label">مساحة عمل واحدة لكل موظف.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق شامل للموظفين يجمع أكثر من 20 خدمة ذاتية في تطبيق أندرويد واحد، خلف تسجيل الدخول عبر Azure AD وحماية Microsoft Intune.</dd></div><div><dt>مساهمتي</dt><dd>بنيت ميزات كاملة عبر 150 commit: النقل بالحافلات (مسارا السائق والراكب وإدارة الرحلة المباشرة)، والتحفيز بالألعاب مع لوحات الصدارة والدعوات، والعروض مع التصفية والبحث، والاستئذانات. وتوليت رموز FCM ووضع الصيانة وإصلاحات المراجعة الأمنية.</dd></div><div><dt>النتيجة</dt><dd>في الإنتاج بنسخة Intune ونسخة عادية، ويُنشر عبر Fastlane.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Hilt</span><span class="tag">RxJava 3</span><span class="tag">Paging 3</span><span class="tag">Intune MAM</span></div>
+          <div class="feat-links"></div></div></details>
+        <details class="row" id="project-dga" data-cat="gov native"><summary><b>هيئة الحكومة الرقمية (DGA)</b><span>حكومي سعودي · أندرويد</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-mint" style="--tilt:-5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">بطاقة الموظف الرقمية</div><div class="ph-title">نورة</div><div class="ph-qr"><svg viewBox="0 0 21 21" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="0" y="9" width="1" height="1"/><rect x="0" y="14" width="1" height="1"/><rect x="0" y="15" width="1" height="1"/><rect x="0" y="16" width="1" height="1"/><rect x="0" y="17" width="1" height="1"/><rect x="0" y="18" width="1" height="1"/><rect x="0" y="19" width="1" height="1"/><rect x="0" y="20" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="1" y="10" width="1" height="1"/><rect x="1" y="11" width="1" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="1" y="14" width="1" height="1"/><rect x="1" y="20" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="2" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="3" y="9" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="4" y="9" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="0" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="8" y="9" width="1" height="1"/><rect x="8" y="15" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="8" y="17" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="11" y="0" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="11" y="8" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="12" y="0" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="14" y="17" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="0" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="16" y="0" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="0" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="17" y="8" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="0" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="0" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="20" y="0" width="1" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/></svg></div><div class="ph-row"><i></i>خدماتي</div><div class="ph-row"><i></i>صندوقي<em>٤</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">06 /</div></div>
-        <h3>هيئة الحكومة الرقمية (DGA)</h3><div class="kind">حكومي سعودي · أندرويد</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>مساحة عمل واحدة لموظفي الهيئة: طلبات الخدمات، والوارد، والأخبار والوسائط، والسياسات، وبطاقة رقمية برمز QR، بالعربية والإنجليزية.</dd></div><div><dt>مساهمتي</dt><dd>عبر 84 commit، بنيت تسجيل الدخول بالبصمة، والإعدادات، و«صندوقي»، والمعاملات مع التحميل المتدرج، وأعدت تصميم الملف الشخصي والبطاقة الرقمية و«خدماتي» مع البحث والتصفية. وقدت جولة إعادة تصميم حوّلت الشبكات إلى قوائم وأصلحت المحاذاة في RTL.</dd></div><div><dt>النتيجة</dt><dd>يعمل في الإنتاج (الإصدار <bdi>1.0.21</bdi>) مع إصلاحات للأعطال والبحث.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Koin</span><span class="tag">Room</span><span class="tag">Paging 3</span><span class="tag">Media3</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov native" id="project-boe">
-        <div class="project-art art-mini art-indigo" style="--tilt:6deg" aria-hidden="true"><span class="project-art-label">ميزات الملف الشخصي كاملة.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>مساحة عمل واحدة لموظفي الهيئة: طلبات الخدمات، والوارد، والأخبار والوسائط، والسياسات، وبطاقة رقمية برمز QR، بالعربية والإنجليزية.</dd></div><div><dt>مساهمتي</dt><dd>عبر 84 commit، بنيت تسجيل الدخول بالبصمة، والإعدادات، و«صندوقي»، والمعاملات مع التحميل المتدرج، وأعدت تصميم الملف الشخصي والبطاقة الرقمية و«خدماتي» مع البحث والتصفية. وقدت جولة إعادة تصميم حوّلت الشبكات إلى قوائم وأصلحت المحاذاة في RTL.</dd></div><div><dt>النتيجة</dt><dd>يعمل في الإنتاج (الإصدار <bdi>1.0.21</bdi>) مع إصلاحات للأعطال والبحث.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Koin</span><span class="tag">Room</span><span class="tag">Paging 3</span><span class="tag">Media3</span></div>
+          <div class="feat-links"></div></div></details>
+        <details class="row" id="project-boe" data-cat="gov native"><summary><b>BOE للأنظمة السعودية</b><span>حكومي سعودي · أندرويد · مساهمة ضمن فريق</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-indigo" style="--tilt:6deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-avatar"></div><div class="ph-title ph-center">الملف الشخصي</div><div class="ph-field">الاسم<b>محمد</b></div><div class="ph-field">البريد<b dir="ltr">m•••@mail.com</b></div><div class="ph-cta">حفظ التغييرات</div><div class="ph-row"><i></i>تغيير كلمة المرور</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">07 /</div><div class="proj-links"><a href="https://play.google.com/store/apps/details?id=com.gov.sa.boe" target="_blank" rel="noopener">Google Play ↖</a></div></div>
-        <h3>BOE للأنظمة السعودية</h3><div class="kind">حكومي سعودي · أندرويد · مساهمة ضمن فريق</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق أندرويد بالعربية والإنجليزية لخدمة الأنظمة السعودية من BOE، يبنيه فريق صغير على هيكل معياري من app وdomain وdata وdi.</dd></div><div><dt>مساهمتي</dt><dd>بنيت ميزات الملف الشخصي: شاشة بيانات المستخدم، وتحديث البيانات، وتغيير كلمة المرور، بدءًا من شاشة Compose وحالات وأحداث ViewModel، مرورًا بحالات الاستخدام والمستودعات وخدمات Retrofit، وصولًا إلى ربطها بـ Koin.</dd></div><div><dt>النتيجة</dt><dd>يستطيع المستخدم عرض ملفه الشخصي وتعديله وتغيير كلمة المرور باللغتين.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Koin</span><span class="tag">Retrofit</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter" id="project-wirdi">
-        <div class="project-art art-mini art-emerald" style="--tilt:-5deg"><span class="project-art-label" aria-hidden="true">القرآن والصلاة وورِدك في تطبيق واحد.</span><span class="mock-note">لقطة حقيقية من التطبيق، الوضع الداكن.</span><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/wirdi/home.webp?v=2.0" alt="الشاشة الرئيسية لتطبيق وِردي في الوضع الداكن" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
-        <div class="proj-top"><div class="proj-ico">08 /</div><div class="proj-links"><a href="https://github.com/AymanOmara/wirdi/releases/latest" target="_blank" rel="noopener">تنزيل لأندرويد ↖</a></div></div>
-        <h3>وِردي (Wirdi)</h3><div class="kind">منتج شخصي · Flutter · iOS وأندرويد</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق واحد للورد اليومي: الأوراد والأذكار حسب الحاجة، والقرآن قراءةً واستماعًا وحفظًا مع التفسير، ومواقيت الصلاة مع الأذان، بالعربية والإنجليزية.</dd></div><div><dt>مساهمتي</dt><dd>صممته وبنيته وحدي (663 من 786 التزامًا) على حزم منفصلة من common وdomain وdata وdi، مع إضافة أندرويد أصلية تشغّل الأذان كاملًا في وقته حتى والتطبيق مغلق، وودجات للشاشة الرئيسية بـ Kotlin وSwiftUI، وتسميع بالصوت يعمل على الهاتف نفسه.</dd></div><div><dt>النتيجة</dt><dd>تصميم جديد بالكامل و28 ميزة، من قارئ المصحف وخطة الحفظ ووضع رمضان إلى السبحة والقبلة وأدوات الزكاة والحج والتلاوات في الخلفية، بمظهرين فاتح وداكن، وأكثر من 1700 اختبار آلي.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Kotlin</span><span class="tag">الإشعارات</span><span class="tag">RTL</span></div>
-        <a class="case-link" href="../work/wirdi.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter native" id="project-adaptive-liquid-glass">
-        <div class="project-art art-mini art-glass" style="--tilt:-5deg"><span class="project-art-label" aria-hidden="true">زجاج iOS 26 السائل في Flutter. واجهة واحدة.</span><span class="mock-note">لقطة حقيقية، iPhone 17 Pro، iOS 26.4.</span><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/adaptive-liquid-glass/controls-dark.webp" alt="حقل بحث زجاجي وأزرار تبديل ومنزلق وأزرار في الوضع الداكن" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
-        <div class="proj-top"><div class="proj-ico">09 /</div><div class="proj-links"><a href="https://pub.dev/packages/adaptive_liquid_glass" target="_blank" rel="noopener">pub.dev ↖</a><a href="https://github.com/AymanOmara/adaptive_liquid_glass" target="_blank" rel="noopener">GitHub ↖</a></div></div>
-        <h3>adaptive_liquid_glass</h3><div class="kind">حزمة Flutter مفتوحة المصدر · iOS وأندرويد</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>لم يكن لتطبيقات Flutter طريقة لمجاراة الزجاج السائل في iOS 26 دون تفريع الكود حسب المنصة، ولا طريقة لإثبات أن النتيجة تشبه SwiftUI فعلًا.</dd></div><div><dt>مساهمتي</dt><dd>صممت الحزمة وبنيتها وحدي: زجاج SwiftUI الأصلي على iOS 26، وبديل بمظلّل (shader) لإصدارات iOS الأقدم، وMaterial 3 على أندرويد، خلف واجهة واحدة تضم أكثر من 40 مكوّنًا زجاجيًا، مع خط قياس يقيّم كل مشهد مقابل SwiftUI.</dd></div><div><dt>النتيجة</dt><dd>75 من 75 مشهدًا مطابقة لـ SwiftUI على المسار الأصلي، وكل مشاهد المظلّل عند SSIM ≥ 0.95، مع دعم RTL كامل وأكثر من 700 اختبار. منشورة على pub.dev.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Swift</span><span class="tag">مظلّلات GLSL</span><span class="tag">Material 3</span><span class="tag">RTL</span><span class="tag">مفتوح المصدر</span></div>
-        <a class="case-link" href="../work/adaptive-liquid-glass.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter" id="project-nextlearning">
-        <div class="project-art art-mini art-rose" aria-hidden="true"><span class="project-art-label">بناء منفرد من Figma إلى الإطلاق.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق أندرويد بالعربية والإنجليزية لخدمة الأنظمة السعودية من BOE، يبنيه فريق صغير على هيكل معياري من app وdomain وdata وdi.</dd></div><div><dt>مساهمتي</dt><dd>بنيت ميزات الملف الشخصي: شاشة بيانات المستخدم، وتحديث البيانات، وتغيير كلمة المرور، بدءًا من شاشة Compose وحالات وأحداث ViewModel، مرورًا بحالات الاستخدام والمستودعات وخدمات Retrofit، وصولًا إلى ربطها بـ Koin.</dd></div><div><dt>النتيجة</dt><dd>يستطيع المستخدم عرض ملفه الشخصي وتعديله وتغيير كلمة المرور باللغتين.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Koin</span><span class="tag">Retrofit</span></div>
+          <div class="feat-links"><a href="https://play.google.com/store/apps/details?id=com.gov.sa.boe" target="_blank" rel="noopener">Google Play ↖</a></div></div></details>
+        <details class="row" id="project-wirdi" data-cat="flutter"><summary><b>وِردي (Wirdi)</b><span>منتج شخصي · Flutter · iOS وأندرويد</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-emerald" style="--tilt:-5deg"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/wirdi/home.webp?v=2.0" alt="الشاشة الرئيسية لتطبيق وِردي في الوضع الداكن" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>لقطة حقيقية من التطبيق، الوضع الداكن.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق واحد للورد اليومي: الأوراد والأذكار حسب الحاجة، والقرآن قراءةً واستماعًا وحفظًا مع التفسير، ومواقيت الصلاة مع الأذان، بالعربية والإنجليزية.</dd></div><div><dt>مساهمتي</dt><dd>صممته وبنيته وحدي (663 من 786 التزامًا) على حزم منفصلة من common وdomain وdata وdi، مع إضافة أندرويد أصلية تشغّل الأذان كاملًا في وقته حتى والتطبيق مغلق، وودجات للشاشة الرئيسية بـ Kotlin وSwiftUI، وتسميع بالصوت يعمل على الهاتف نفسه.</dd></div><div><dt>النتيجة</dt><dd>تصميم جديد بالكامل و28 ميزة، من قارئ المصحف وخطة الحفظ ووضع رمضان إلى السبحة والقبلة وأدوات الزكاة والحج والتلاوات في الخلفية، بمظهرين فاتح وداكن، وأكثر من 1700 اختبار آلي.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Kotlin</span><span class="tag">الإشعارات</span><span class="tag">RTL</span></div>
+          <div class="feat-links"><a href="../work/wirdi.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a><a href="https://github.com/AymanOmara/wirdi/releases/latest" target="_blank" rel="noopener">تنزيل لأندرويد ↖</a></div></div></details>
+        <details class="row" id="project-adaptive-liquid-glass" data-cat="flutter native"><summary><b>adaptive_liquid_glass</b><span>حزمة Flutter مفتوحة المصدر · iOS وأندرويد</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-glass" style="--tilt:-5deg"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/adaptive-liquid-glass/controls-dark.webp" alt="حقل بحث زجاجي وأزرار تبديل ومنزلق وأزرار في الوضع الداكن" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>لقطة حقيقية، iPhone 17 Pro، iOS 26.4.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>لم يكن لتطبيقات Flutter طريقة لمجاراة الزجاج السائل في iOS 26 دون تفريع الكود حسب المنصة، ولا طريقة لإثبات أن النتيجة تشبه SwiftUI فعلًا.</dd></div><div><dt>مساهمتي</dt><dd>صممت الحزمة وبنيتها وحدي: زجاج SwiftUI الأصلي على iOS 26، وبديل بمظلّل (shader) لإصدارات iOS الأقدم، وMaterial 3 على أندرويد، خلف واجهة واحدة تضم أكثر من 40 مكوّنًا زجاجيًا، مع خط قياس يقيّم كل مشهد مقابل SwiftUI.</dd></div><div><dt>النتيجة</dt><dd>75 من 75 مشهدًا مطابقة لـ SwiftUI على المسار الأصلي، وكل مشاهد المظلّل عند SSIM ≥ 0.95، مع دعم RTL كامل وأكثر من 700 اختبار. منشورة على pub.dev.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Swift</span><span class="tag">مظلّلات GLSL</span><span class="tag">Material 3</span><span class="tag">RTL</span><span class="tag">مفتوح المصدر</span></div>
+          <div class="feat-links"><a href="../work/adaptive-liquid-glass.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a><a href="https://pub.dev/packages/adaptive_liquid_glass" target="_blank" rel="noopener">pub.dev ↖</a><a href="https://github.com/AymanOmara/adaptive_liquid_glass" target="_blank" rel="noopener">GitHub ↖</a></div></div></details>
+        <details class="row" id="project-nextlearning" data-cat="flutter"><summary><b>Next Learning</b><span>مشروع لعميل · منصة تعليمية · Flutter</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-rose" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">استكشف</div><div class="ph-field">ابحث عن دورة<b>⌕</b></div><div class="ph-chips"><span class="on">الكل</span><span>برمجة</span><span>تصميم</span></div><div class="ph-row"><i></i>أساسيات Flutter<em>4.8</em></div><div class="ph-row"><i></i>تصميم الواجهات<em>4.6</em></div><div class="ph-row"><i></i>إدارة المشاريع<em>4.7</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">10 /</div></div>
-        <h3>Next Learning</h3><div class="kind">مشروع لعميل · منصة تعليمية · Flutter</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق جوال لمنصة دورات: تصفح التصنيفات ومزودي التدريب، والبحث في الدورات وتصفيتها، وتفاصيل الدورة، وطلبات المتعلمين، بناءً على تصميم Figma وواجهة API قائمة.</dd></div><div><dt>مساهمتي</dt><dd>بنيت التطبيق وحدي (جميع الـ 85 commit) على حزم منفصلة common وdomain وdata وdi، مع Cubit لكل شاشة، وget_it، وRetrofit، وناقل أحداث يربط لوحة التصفية بالبحث.</dd></div><div><dt>النتيجة</dt><dd>التصفح كزائر وتسجيل الدخول، والتسجيل على خطوتين مع اختيار الاهتمامات، والرئيسية، والاستكشاف مع بحث بعشرة مرشحات، وتفاصيل الدورة في ستة تبويبات، والطلبات، وتعديل الملف الشخصي وتغيير كلمة المرور، بالعربية والإنجليزية.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Retrofit</span><span class="tag">RTL</span></div>
-        <a class="case-link" href="../work/next-learning.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter fullstack" id="project-rahtk">
-        <div class="project-art art-mini art-lime" style="--tilt:5deg" aria-hidden="true"><span class="project-art-label">تسوّق، ادفع، وتذكّر.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق جوال لمنصة دورات: تصفح التصنيفات ومزودي التدريب، والبحث في الدورات وتصفيتها، وتفاصيل الدورة، وطلبات المتعلمين، بناءً على تصميم Figma وواجهة API قائمة.</dd></div><div><dt>مساهمتي</dt><dd>بنيت التطبيق وحدي (جميع الـ 85 commit) على حزم منفصلة common وdomain وdata وdi، مع Cubit لكل شاشة، وget_it، وRetrofit، وناقل أحداث يربط لوحة التصفية بالبحث.</dd></div><div><dt>النتيجة</dt><dd>التصفح كزائر وتسجيل الدخول، والتسجيل على خطوتين مع اختيار الاهتمامات، والرئيسية، والاستكشاف مع بحث بعشرة مرشحات، وتفاصيل الدورة في ستة تبويبات، والطلبات، وتعديل الملف الشخصي وتغيير كلمة المرور، بالعربية والإنجليزية.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Retrofit</span><span class="tag">RTL</span></div>
+          <div class="feat-links"><a href="../work/next-learning.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div></details>
+        <details class="row" id="project-rahtk" data-cat="flutter fullstack"><summary><b>راحتك (Rahtk)</b><span>تجارة إلكترونية متكاملة</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-lime" style="--tilt:5deg" aria-hidden="true"><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">Your cart</div><div class="ph-title">3 items</div><div class="ph-row"><i></i>Coffee beans<em>320</em></div><div class="ph-row"><i></i>Filter papers<em>45</em></div><div class="ph-field">Remind me<b>Every 30 days</b></div><div class="ph-cta">Checkout</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">11 /</div><div class="proj-links"><a href="https://github.com/AymanOmara/rahtk-mobile" target="_blank" rel="noopener">التطبيق ↖</a><a href="https://github.com/AymanOmara/rahtk" target="_blank" rel="noopener">API ↖</a></div></div>
-        <h3>راحتك (Rahtk)</h3><div class="kind">تجارة إلكترونية متكاملة</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>منتج تجارة إلكترونية يشمل التسوق عبر الجوال والدفع وتذكيرات الشراء.</dd></div><div><dt>مساهمتي</dt><dd>بنيت تطبيق Flutter وواجهة API بـ <bdi>.NET 8</bdi> مع EF Core وHangfire وFirebase.</dd></div><div><dt>النتيجة</dt><dd>ربطت تصفح المنتجات والعناوين وخيارات الدفع والتذكيرات المجدولة والإشعارات الفورية.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">.NET 8</span><span class="tag">EF Core</span><span class="tag">Firebase</span></div>
-        <a class="case-link" href="../work/rahtk.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter fullstack" id="project-ibnsina">
-        <div class="project-art art-mini art-sky" aria-hidden="true"><span class="project-art-label">أُعيد بناؤه من <bdi>Xamarin</bdi> إلى Flutter.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>منتج تجارة إلكترونية يشمل التسوق عبر الجوال والدفع وتذكيرات الشراء.</dd></div><div><dt>مساهمتي</dt><dd>بنيت تطبيق Flutter وواجهة API بـ <bdi>.NET 8</bdi> مع EF Core وHangfire وFirebase.</dd></div><div><dt>النتيجة</dt><dd>ربطت تصفح المنتجات والعناوين وخيارات الدفع والتذكيرات المجدولة والإشعارات الفورية.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">.NET 8</span><span class="tag">EF Core</span><span class="tag">Firebase</span></div>
+          <div class="feat-links"><a href="../work/rahtk.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a><a href="https://github.com/AymanOmara/rahtk-mobile" target="_blank" rel="noopener">التطبيق ↖</a><a href="https://github.com/AymanOmara/rahtk" target="_blank" rel="noopener">API ↖</a></div></div></details>
+        <details class="row" id="project-ibnsina" data-cat="flutter fullstack"><summary><b>ابن سينا</b><span>إعادة بناء نظام قديم · جوال + لوحة تحكم ويب + API</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sky" aria-hidden="true"><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">Good evening</div><div class="ph-field">Search products<b>⌕</b></div><div class="ph-grid"><div class="ph-tile"><i></i><span>Vitamins</span></div><div class="ph-tile"><i></i><span>Skin care</span></div><div class="ph-tile"><i></i><span>Baby care</span></div><div class="ph-tile"><i></i><span>Offers</span></div></div><div class="ph-row"><i></i>My orders<em>2</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">12 /</div><div class="proj-links"><a href="https://github.com/AymanOmara/ibn_sina_flutter" target="_blank" rel="noopener">التطبيق ↖</a><a href="https://github.com/AymanOmara/sina_dashboard" target="_blank" rel="noopener">لوحة التحكم ↖</a></div></div>
-        <h3>ابن سينا</h3><div class="kind">إعادة بناء نظام قديم · جوال + لوحة تحكم ويب + API</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق قديم مبني بـ Xamarin (C#) ظل المتجر يرفضه حتى بعد أن أصلحت أخطاءه.</dd></div><div><dt>مساهمتي</dt><dd>أعدت بناء التطبيق من الصفر بـ Flutter، وبنيت لوحة تحكم ويب بـ Flutter للعميل، وساهمت في الواجهة الخلفية بـ ASP.NET Core.</dd></div><div><dt>النتيجة</dt><dd>حلّ تطبيق Flutter قابل للصيانة محل التطبيق المرفوض، مع لوحة التحكم والـ API.</dd></div></dl>
-        <div class="tags"><span class="tag"><bdi>Xamarin → Flutter</bdi></span><span class="tag">Flutter Web</span><span class="tag">ASP.NET Core</span></div>
-        <a class="case-link" href="../work/ibn-sina.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="native" id="project-kept">
-        <div class="project-art art-mini art-violet" style="--tilt:-5deg" aria-hidden="true"><span class="project-art-label">انسخ هنا والصق هناك.</span><span class="mock-note">لقطة حقيقية من التطبيق ببيانات تجريبية.</span><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/kept/home.webp" alt="" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
-        <div class="proj-top"><div class="proj-ico">13 /</div><div class="proj-links"><a href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">App Store ↖</a><a href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↖</a></div></div>
-        <h3>Kept</h3><div class="kind">منتج · Mac · iPhone · أندرويد · Windows</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>ما تنسخه على جهاز لا يصل إلى الآخر، وسجل الحافظة قد يحوي بيانات حساسة.</dd></div><div><dt>مساهمتي</dt><dd>بنيت تطبيقات Mac وiPhone وأندرويد وWindows، وحزمة Swift المشتركة، وخدمة الحسابات والترحيل، والموقع.</dd></div><div><dt>النتيجة</dt><dd>متاح على متجر App Store للـ Mac والـ iPhone بسبع لغات، ومعه نسخة تجريبية لـ Windows.</dd></div></dl>
-        <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Kotlin</span><span class="tag">C#</span><span class="tag">Cloudflare Workers</span></div>
-        <a class="case-link" href="work/kept.html">اقرأ دراسة الحالة <span aria-hidden="true">←</span></a>
-      </article>
-
-      <article class="proj reveal with-art" data-cat="flutter" id="project-hojozat">
-        <div class="project-art art-mini art-sand" style="--tilt:-5deg" aria-hidden="true"><span class="project-art-label">تطبيقان وواجهة خلفية واحدة.</span><span class="mock-note">نموذج توضيحي.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>تطبيق قديم مبني بـ Xamarin (C#) ظل المتجر يرفضه حتى بعد أن أصلحت أخطاءه.</dd></div><div><dt>مساهمتي</dt><dd>أعدت بناء التطبيق من الصفر بـ Flutter، وبنيت لوحة تحكم ويب بـ Flutter للعميل، وساهمت في الواجهة الخلفية بـ ASP.NET Core.</dd></div><div><dt>النتيجة</dt><dd>حلّ تطبيق Flutter قابل للصيانة محل التطبيق المرفوض، مع لوحة التحكم والـ API.</dd></div></dl>
+          <div class="tags"><span class="tag"><bdi>Xamarin → Flutter</bdi></span><span class="tag">Flutter Web</span><span class="tag">ASP.NET Core</span></div>
+          <div class="feat-links"><a href="../work/ibn-sina.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a><a href="https://github.com/AymanOmara/ibn_sina_flutter" target="_blank" rel="noopener">التطبيق ↖</a><a href="https://github.com/AymanOmara/sina_dashboard" target="_blank" rel="noopener">لوحة التحكم ↖</a></div></div></details>
+        <details class="row" id="project-hojozat" data-cat="flutter"><summary><b>حجوزات</b><span>حجوزات · الكويت · تطبيقا عملاء وإدارة</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sand" style="--tilt:-5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">حجز جديد</div><div class="ph-title">شاليه الخيران</div><div class="ph-field">الوصول<b>الخميس ١٢</b></div><div class="ph-field">المغادرة<b>السبت ١٤</b></div><div class="ph-cta">تأكيد الحجز</div><div class="ph-row"><i></i>مسح رمز QR</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">14 /</div></div>
-        <h3>حجوزات</h3><div class="kind">حجوزات · الكويت · تطبيقا عملاء وإدارة</div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>احتاج أصحاب الشاليهات وعملاؤهم إلى حجز الحجوزات ودفعها وتأكيد الوصول عبر تطبيقين على واجهة خلفية مشتركة.</dd></div><div><dt>مساهمتي</dt><dd>تسلّمت تطبيقي Flutter من شيفرة وكالة سابقة وأنجزت معظم التعديلات اللاحقة (80 من 81 و37 من 38): أعدت بناء مساري الحجز والدفع، وتقويم توفر مخصصًا، والإشعارات الفورية، وتأكيد الوصول عبر QR لأصحاب الشاليهات.</dd></div><div><dt>النتيجة</dt><dd>أطلقت إصدارات ديسمبر 2023 الإنتاجية، وحوّلت تطبيق العملاء إلى ثلاثة تطبيقات بعلامات مختلفة، ثم أضفت الحجوزات المجانية ونماذج بيانات العملاء التي يحددها الخادم.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">FCM</span><span class="tag">عربي / إنجليزي</span></div>
-        <a class="case-link" href="../work/hojozat.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a>
-      </article>
-
-      <article class="proj reveal with-art" data-cat="fullstack" id="project-perfectorder">
-        <div class="project-art art-mini art-lime" style="--tilt:3deg" aria-hidden="true"><span class="project-art-label">طلبات متزامنة لحظيًا.</span><span class="mock-note">نموذج توضيحي.</span><div class="mac"><div class="mac-bar"><i></i><i></i><i></i><span>Orders · live</span></div><div class="mac-body"><div class="mac-row"><b>#1042</b>Table 4<span class="st live">Preparing</span></div><div class="mac-row on"><b>#1043</b>Pickup<span class="st live">Collected</span></div><div class="mac-row"><b>#1039</b>Table 9<span class="st">Closed</span></div><div class="mac-row"><b>#1044</b>Delivery<span class="st">New</span></div><div class="mac-row">SignalR connected<em>● live</em></div></div></div></div>
-        <div class="proj-top"><div class="proj-ico">15 /</div></div>
-        <h3>PerfectOrder</h3><div class="kind">إدارة الطلبات · نموذج مبدئي بـ <bdi>.NET</bdi></div>
-        <dl class="project-story"><div><dt>التحدي</dt><dd>استكشاف إدارة تعاونية للطلبات مع تحديثات لحظية ودورة حياة منظمة للطلب.</dd></div><div><dt>مساهمتي</dt><dd>بنيت واجهة API بـ ASP.NET Core مع EF Core وSQL Server وSignalR وMediatR، بمعمارية قائمة على الميزات ونمط المستودع.</dd></div><div><dt>النتيجة</dt><dd>نموذج مبدئي بتحديثات طلبات متزامنة، ومعالجة للصور، ومسار عمل من الاستلام حتى الإغلاق.</dd></div></dl>
-        <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SignalR</span><span class="tag">MediatR</span></div>
-      </article>
+        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>احتاج أصحاب الشاليهات وعملاؤهم إلى حجز الحجوزات ودفعها وتأكيد الوصول عبر تطبيقين على واجهة خلفية مشتركة.</dd></div><div><dt>مساهمتي</dt><dd>تسلّمت تطبيقي Flutter من شيفرة وكالة سابقة وأنجزت معظم التعديلات اللاحقة (80 من 81 و37 من 38): أعدت بناء مساري الحجز والدفع، وتقويم توفر مخصصًا، والإشعارات الفورية، وتأكيد الوصول عبر QR لأصحاب الشاليهات.</dd></div><div><dt>النتيجة</dt><dd>أطلقت إصدارات ديسمبر 2023 الإنتاجية، وحوّلت تطبيق العملاء إلى ثلاثة تطبيقات بعلامات مختلفة، ثم أضفت الحجوزات المجانية ونماذج بيانات العملاء التي يحددها الخادم.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">FCM</span><span class="tag">عربي / إنجليزي</span></div>
+          <div class="feat-links"><a href="../work/hojozat.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div></details>
+        <details class="row" id="project-perfectorder" data-cat="fullstack"><summary><b>PerfectOrder</b><span>إدارة الطلبات · نموذج مبدئي بـ <bdi>.NET</bdi></span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-lime" style="--tilt:3deg" aria-hidden="true"><div class="mac"><div class="mac-bar"><i></i><i></i><i></i><span>Orders · live</span></div><div class="mac-body"><div class="mac-row"><b>#1042</b>Table 4<span class="st live">Preparing</span></div><div class="mac-row on"><b>#1043</b>Pickup<span class="st live">Collected</span></div><div class="mac-row"><b>#1039</b>Table 9<span class="st">Closed</span></div><div class="mac-row"><b>#1044</b>Delivery<span class="st">New</span></div><div class="mac-row">SignalR connected<em>● live</em></div></div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+          <dl class="project-story"><div><dt>التحدي</dt><dd>استكشاف إدارة تعاونية للطلبات مع تحديثات لحظية ودورة حياة منظمة للطلب.</dd></div><div><dt>مساهمتي</dt><dd>بنيت واجهة API بـ ASP.NET Core مع EF Core وSQL Server وSignalR وMediatR، بمعمارية قائمة على الميزات ونمط المستودع.</dd></div><div><dt>النتيجة</dt><dd>نموذج مبدئي بتحديثات طلبات متزامنة، ومعالجة للصور، ومسار عمل من الاستلام حتى الإغلاق.</dd></div></dl>
+          <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SignalR</span><span class="tag">MediatR</span></div>
+          <div class="feat-links"></div></div></details>
+      </div>
+      <div class="stage" id="stage" aria-hidden="true"></div>
     </div>
   </div>
 </section>
 
 <section id="about" class="tinted">
   <div class="wrap reveal">
-    <div class="eyebrow">02 / نبذة عني</div>
     <h2>من iOS الأصلي إلى تسليم المنتج كاملًا.</h2>
     <div class="about-grid">
       <div>
@@ -248,10 +201,10 @@
         <p>أحاول أن أزيل العوائق عن الفريق مبكرًا. حين لم تكن الواجهة الخلفية لتطبيق NCA جاهزة، بنيت API وهمية ليستمر العمل. أبني الأمان من البداية قبل أن يكتشف اختبار الاختراق الثغرات، وأصمّم الشاشات العربية من اليمين إلى اليسار منذ اليوم الأول بدل ترقيعها لاحقًا. أبحث عن فريق أتولّى فيه معمارية الجوال وأساعد الآخرين على الإطلاق.</p>
       </div>
       <div class="pill-list">
-        <div class="pill"><span class="ico">01</span><div><h3>Clean Architecture</h3><p>شيفرة بطبقات قابلة للاختبار، تبقى سهلة التعديل بعد عامين.</p></div></div>
-        <div class="pill"><span class="ico">02</span><div><h3>RTL والتعريب</h3><p>تطبيقات عربية وإنجليزية مبنية من اليمين إلى اليسار منذ البداية.</p></div></div>
-        <div class="pill"><span class="ico">03</span><div><h3>ملكية كاملة للمنتج</h3><p>من استلام التصميم ← الجوال ← API ← لوحة التحكم ← النشر في المتاجر.</p></div></div>
-        <div class="pill"><span class="ico">04</span><div><h3>الجودة</h3><p>اختبارات وحدة بـ MockK وbloc_test، ومتابعة التغطية، ومراجعة الشيفرة.</p></div></div>
+        <div class="pill"><div><h3>Clean Architecture</h3><p>شيفرة بطبقات قابلة للاختبار، تبقى سهلة التعديل بعد عامين.</p></div></div>
+        <div class="pill"><div><h3>RTL والتعريب</h3><p>تطبيقات عربية وإنجليزية مبنية من اليمين إلى اليسار منذ البداية.</p></div></div>
+        <div class="pill"><div><h3>ملكية كاملة للمنتج</h3><p>من استلام التصميم ← الجوال ← API ← لوحة التحكم ← النشر في المتاجر.</p></div></div>
+        <div class="pill"><div><h3>الجودة</h3><p>اختبارات وحدة بـ MockK وbloc_test، ومتابعة التغطية، ومراجعة الشيفرة.</p></div></div>
       </div>
     </div>
   </div>
@@ -260,84 +213,60 @@
 <section id="experience">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow">03 / المسيرة</div>
       <h2>فرق عملت معها.</h2>
       <p class="lead">أكثر من 5 سنوات بين شركات منتجات ووكالات وعمل حر. العمل الجزئي والمستقل موضّح أدناه.</p>
     </div>
-    <div class="timeline">
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>مطوّر تطبيقات جوال وبرمجيات</h3><div class="co">عمل حر</div></div><div class="meta">أبريل 2024 – حتى الآن<br>عن بُعد · عمل مستقل بجانب الوظائف</div></div>
+    <div class="roles">
+      <details class="role"><summary><b>عمل حر</b><span>مطوّر تطبيقات جوال وبرمجيات</span><time>أبريل 2024 – حتى الآن</time><i aria-hidden="true"></i></summary><div class="role-body"><p>عن بُعد · عمل مستقل بجانب الوظائف</p>
         <ul>
           <li>أبني وأطوّر تطبيقات Flutter لأندرويد وiOS لعملاء في المنطقة.</li>
           <li>أبني واجهات خلفية بـ <strong><bdi>.NET</bdi></strong> وأربطها بتطبيقات الجوال.</li>
           <li>أدير عدة مشاريع للعملاء في وقت واحد، من المتطلبات حتى التسليم.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Hilt</span><span class="tag">ASP.NET Core</span></div>
-      </div></div>
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>مطوّر تطبيقات جوال أول</h3><div class="co">2P Perfect Presentation</div></div><div class="meta">أبريل 2026 – يونيو 2026<br>الجيزة، مصر · من المكتب</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Hilt</span><span class="tag">ASP.NET Core</span></div></div></details>
+      <details class="role"><summary><b>2P Perfect Presentation</b><span>مطوّر تطبيقات جوال أول</span><time>أبريل 2026 – يونيو 2026</time><i aria-hidden="true"></i></summary><div class="role-body"><p>الجيزة، مصر · من المكتب</p>
         <ul>
           <li>صمّمت <strong>perfect_logger</strong>، مكتبة Flutter مخصصة مبنية على Dio وSignalR لتوحيد المراقبة في بيئة الإنتاج وتتبع الأخطاء لحظيًا.</li>
           <li>قدت ميزات أساسية في تطبيق ERP للجوال، وأصلحت أخطاء حرجة، وأعدت هيكلة شيفرة قديمة مع فريقي تجربة المستخدم وتحليل الأعمال.</li>
           <li>بنيت ميزات لحظية لتطبيقات محادثة مؤسسية بـ <strong>SignalR</strong>، مع مزامنة الأحداث بين أجهزة الجوال بزمن استجابة منخفض.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">SignalR</span><span class="tag">Dio</span><span class="tag">ERP</span></div>
-      </div></div>
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>مطوّر تطبيقات جوال أول</h3><div class="co">Sure Global Technology</div></div><div class="meta">أكتوبر 2023 – أبريل 2026<br>القاهرة، مصر · من المكتب</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">SignalR</span><span class="tag">Dio</span><span class="tag">ERP</span></div></div></details>
+      <details class="role" open><summary><b>Sure Global Technology</b><span>مطوّر تطبيقات جوال أول</span><time>أكتوبر 2023 – أبريل 2026</time><i aria-hidden="true"></i></summary><div class="role-body"><p>القاهرة، مصر · من المكتب</p>
         <ul>
           <li>أعدت بناء <strong>تطبيق مدار للخدمة الذاتية للموارد البشرية</strong> من الصفر بـ Flutter بعد أن تبيّن أن الشيفرة القديمة غير قابلة للصيانة. كمطوّر رئيسي، صمّمت وبنيت <strong>17 وحدة</strong> (الحضور، والإجازات، والعمل الإضافي، والمهام الرسمية، والنقل، والتدريب، والشهادات وغيرها) على Clean Architecture معيارية: أكثر من 100 شاشة، و157 نقطة نهاية API، ونحو 80 ألف سطر شيفرة.</li>
           <li>مساهم أساسي في <strong>اعتماد حكومي</strong>، تطبيق NCGR على أندرويد لوزارة المالية السعودية (367 commit): شاشات القرارات والاجتماعات واللجان بـ Jetpack Compose وMVI وPaging 3 وHilt، ووصلت إلى <strong>تغطية اختبارات بنسبة 90%</strong> باستخدام MockK.</li>
           <li>بنيت ميزات النقل بالحافلات والتحفيز بالألعاب والعروض والاستئذانات في تطبيق موظفي <strong>وزارة السياحة</strong> الشامل (Azure AD وIntune)، وسلّمت تسجيل الدخول والملف الشخصي والبطاقة الرقمية و«خدماتي» و«صندوقي» في تطبيق <strong>هيئة الحكومة الرقمية (DGA)</strong>، وساهمت بميزات الملف الشخصي في تطبيق <strong>BOE</strong>.</li>
           <li>أكبر مساهم في تطبيق موظفي <strong>NCA</strong> بـ Flutter (تسجيل الدخول عبر Azure AD، والحضور، والإجازات، والزيارات، وكتالوج الخدمات)، وبنيت API وهمية بـ <bdi>.NET 8</bdi> تحاكي 33 نقطة نهاية ليختبر الفريق قبل جاهزية الواجهة الخلفية.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC</span><span class="tag">Jetpack Compose</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span><span class="tag">.NET</span></div>
-      </div></div>
-
-      <div class="job reveal"><div class="job-card"><div class="job-head"><div><h3>مطوّر Flutter أول</h3><div class="co">PFI · فلوسي</div></div><div class="meta">أكتوبر 2024 – حتى الآن<br>عن بُعد · دوام جزئي</div></div><ul><li>قدت تسليم تطبيق الاستثمار كمطوّر رئيسي (نحو 80% من أكثر من 700 commit): التحقق الإلكتروني من الهوية مع صورة تحقق حيوية، والصناديق، والأوامر، والإيداع والسحب من المحفظة، والإشعارات، على حزم Dart معيارية مع BLoC/Cubit.</li><li>حصّنت التطبيق بتثبيت شهادات SSL، وتشفير البيانات بـ AES-256-GCM، وحماية وقت التشغيل بـ freeRASP، وكشف كسر الحماية، والمصادقة الحيوية، والتخزين الآمن للرموز، ثم عالجت جميع ملاحظات اختبار اختراق مستقل.</li><li>كتبت 580 اختبار وحدة عبر طبقتي البيانات والمنطق.</li><li>أعددت CI/CD على GitHub Actions وJenkins وAzure DevOps بنسختي تطوير وإنتاج، وإصدارات مموّهة الشيفرة، وFirebase App Distribution.</li></ul><div class="tags"><span class="tag">Flutter</span><span class="tag">الأمان</span><span class="tag">CI/CD</span><span class="tag">دوام جزئي</span></div></div></div>
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>مطوّر تطبيقات جوال</h3><div class="co">Deals</div></div><div class="meta">أبريل 2023 – فبراير 2024<br>الكويت · عن بُعد · دوام جزئي</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC</span><span class="tag">Jetpack Compose</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span><span class="tag">.NET</span></div></div></details>
+      <details class="role"><summary><b>PFI · فلوسي</b><span>مطوّر Flutter أول</span><time>أكتوبر 2024 – حتى الآن</time><i aria-hidden="true"></i></summary><div class="role-body"><p>عن بُعد · دوام جزئي</p>
+        <ul><li>قدت تسليم تطبيق الاستثمار كمطوّر رئيسي (نحو 80% من أكثر من 700 commit): التحقق الإلكتروني من الهوية مع صورة تحقق حيوية، والصناديق، والأوامر، والإيداع والسحب من المحفظة، والإشعارات، على حزم Dart معيارية مع BLoC/Cubit.</li><li>حصّنت التطبيق بتثبيت شهادات SSL، وتشفير البيانات بـ AES-256-GCM، وحماية وقت التشغيل بـ freeRASP، وكشف كسر الحماية، والمصادقة الحيوية، والتخزين الآمن للرموز، ثم عالجت جميع ملاحظات اختبار اختراق مستقل.</li><li>كتبت 580 اختبار وحدة عبر طبقتي البيانات والمنطق.</li><li>أعددت CI/CD على GitHub Actions وJenkins وAzure DevOps بنسختي تطوير وإنتاج، وإصدارات مموّهة الشيفرة، وFirebase App Distribution.</li></ul>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">الأمان</span><span class="tag">CI/CD</span><span class="tag">دوام جزئي</span></div></div></details>
+      <details class="role"><summary><b>Deals</b><span>مطوّر تطبيقات جوال</span><time>أبريل 2023 – فبراير 2024</time><i aria-hidden="true"></i></summary><div class="role-body"><p>الكويت · عن بُعد · دوام جزئي</p>
         <ul>
           <li>تسلّمت <strong>حجوزات</strong>، تطبيقي Flutter (للعملاء ولإدارة الأعمال) على واجهة خلفية مشتركة، وأطلقت أول إصدار إنتاجي لكليهما في ديسمبر 2023.</li>
           <li>بنيت مسارات الحجز والطلب والدفع، وإشعارات Firebase، وماسح QR لأصحاب الشاليهات، ثم سلّمت متطلبات جديدة مثل الحجوزات المجانية.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">Firebase</span><span class="tag">حجوزات</span></div>
-      </div></div>
-
-      <details class="older-roles reveal">
-        <summary>أدوار سابقة <span>Celltek · Arab Resource Group · إبداع، 2021–2023</span></summary>
-      <div class="job"><div class="job-card">
-        <div class="job-head"><div><h3>مهندس برمجيات أول</h3><div class="co">Celltek</div></div><div class="meta">فبراير 2023 – أغسطس 2023<br>القاهرة، مصر · من المكتب</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">Firebase</span><span class="tag">حجوزات</span></div></div></details>
+      <details class="role"><summary><b>Celltek</b><span>مهندس برمجيات أول</span><time>فبراير 2023 – أغسطس 2023</time><i aria-hidden="true"></i></summary><div class="role-body"><p>القاهرة، مصر · من المكتب</p>
         <ul>
           <li>طوّرت تطبيقي Flutter في بيئة الإنتاج.</li>
           <li>بنيت روبوت محادثة على Messenger بـ JavaScript لدعم العملاء آليًا، وموقعًا متجاوبًا بـ JavaScript خالص.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">JavaScript</span></div>
-      </div></div>
-
-      <div class="job"><div class="job-card">
-        <div class="job-head"><div><h3>مهندس برمجيات</h3><div class="co">Arab Resource Group</div></div><div class="meta">أغسطس 2021 – فبراير 2023<br>القاهرة، مصر · من المكتب</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">JavaScript</span></div></div></details>
+      <details class="role"><summary><b>Arab Resource Group</b><span>مهندس برمجيات</span><time>أغسطس 2021 – فبراير 2023</time><i aria-hidden="true"></i></summary><div class="role-body"><p>القاهرة، مصر · من المكتب</p>
         <ul>
           <li>صمّمت وبنيت ونشرت تطبيقات iOS وأندرويد، منها <strong>تطبيق RINO للخدمة الذاتية على iOS</strong> الذي بنيته وحدي بـ UIKit وAlamofire، مع دعم مطوّري أندرويد في الفريق.</li>
           <li>بنيت تطبيق <strong>نقاط بيع لسطح المكتب بـ Flutter</strong> للشركة.</li>
           <li>أدرت عمليات النشر على Azure مع التركيز على التكلفة، وصنت مشاريع <bdi>.NET</bdi> في الشركة.</li>
         </ul>
-        <div class="tags"><span class="tag">UIKit</span><span class="tag">Android</span><span class="tag">Flutter Desktop</span><span class="tag">Azure</span><span class="tag">.NET</span></div>
-      </div></div>
-
-      <div class="job"><div class="job-card">
-        <div class="job-head"><div><h3>متدرّب iOS</h3><div class="co">إبداع للتقنية الرقمية</div></div><div class="meta">يوليو 2021 – أغسطس 2021<br>قطر · تدريب</div></div>
-        <div class="tags tags-flush"><span class="tag">iOS</span><span class="tag">Swift</span></div>
-      </div></div>
-      </details>
+        <div class="tags"><span class="tag">UIKit</span><span class="tag">Android</span><span class="tag">Flutter Desktop</span><span class="tag">Azure</span><span class="tag">.NET</span></div></div></details>
+      <details class="role"><summary><b>إبداع للتقنية الرقمية</b><span>متدرّب iOS</span><time>يوليو 2021 – أغسطس 2021</time><i aria-hidden="true"></i></summary><div class="role-body"><p>قطر · تدريب</p>
+        
+        <div class="tags tags-flush"><span class="tag">iOS</span><span class="tag">Swift</span></div></div></details>
     </div>
 
-    <div class="job reveal">
-      <div class="eyebrow">التعليم</div>
+    <div class="job edu reveal">
       <div class="job-head"><div><h3>بكالوريوس نظم المعلومات</h3><div class="co">جامعة مصر للعلوم والتكنولوجيا</div><p class="lead">كلية إدارة الأعمال</p></div><div class="meta">2016 – 2020</div></div>
     </div>
   </div>
@@ -346,7 +275,6 @@
 <section id="skills" class="tinted">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow">04 / أدوات العمل</div>
       <h2>مهارات أستخدمها في بيئة الإنتاج.</h2>
     </div>
     <div class="skills">
@@ -364,7 +292,6 @@
   <div class="wrap">
     <div class="gh-head reveal">
       <div>
-        <div class="eyebrow">05 / أبني بشكل مفتوح</div>
         <h2>استكشف الشيفرة.</h2>
         <p class="lead">مجموعة مختارة من مستودعاتي للجوال وسطح المكتب والواجهات الخلفية. كل منها يُظهر جانبًا مختلفًا من طريقة عملي.</p>
       </div>
@@ -377,7 +304,6 @@
 <section id="contact">
   <div class="wrap">
     <div class="contact-box reveal">
-      <div class="eyebrow">لديك فكرة؟</div>
       <h2>ماذا سنبني معًا؟</h2>
       <p class="lead">متاح لأدوار جوال أول أو قيادية ولمشاريع حرة بـ Flutter أو أندرويد أو iOS، أو لمنتج كامل بواجهة خلفية بـ <bdi>.NET</bdi>.</p>
       <p class="contact-location">مقيم في القاهرة، مصر · <span id="cairo-time">بتوقيت القاهرة</span></p>
@@ -401,6 +327,7 @@
   </div>
 </footer>
 
+<script src="../redesign.js" defer></script>
 <script src="../script.js" defer></script>
 <script src="../universe.js" defer></script>
 </body>

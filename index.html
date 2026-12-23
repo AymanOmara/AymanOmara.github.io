@@ -27,6 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="redesign.css">
 </head>
 <body>
 
@@ -58,7 +59,6 @@
 </header>
 <section class="introduction" id="introduction">
   <div class="reading-width reveal">
-    <div class="eyebrow">SENIOR MOBILE ENGINEER · CAIRO, EGYPT</div>
     <h2>I ship the apps<br>that are hard to ship.</h2>
     <p>Government apps with strict security reviews. A fintech app that had to pass a penetration test. A legacy HR system nobody could maintain, and a Xamarin app the store kept rejecting. I’m Ayman, a senior mobile engineer in Flutter, Android and iOS, and I take apps like these all the way to release, in Arabic and English, right-to-left from day one.</p>
     <div class="intro-actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn ghost" href="assets/Ayman-Omara-CV.pdf" download>Download CV <span>↓</span></a></div>
@@ -68,184 +68,137 @@
   </div>
 </section>
 <section id="projects">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="eyebrow">01 / SELECTED WORK</div>
-      <h2>Government, fintech, and products I’ve built.</h2>
-      <p class="lead">Apps I’ve built for government and private clients. Where a repository is public, the card links to its code; otherwise the card describes the work.</p>
-    </div>
-    <div class="filters reveal" id="filters">
-      <button class="filter active" data-f="all">All</button>
-      <button class="filter" data-f="gov">GovTech</button>
-      <button class="filter" data-f="flutter">Flutter</button>
-      <button class="filter" data-f="native">Native iOS / Android</button>
-      <button class="filter" data-f="fullstack">Full-stack</button>
-    </div>
-    <div class="grid" id="grid">
-      <article class="proj reveal featured featured-gov" data-cat="gov flutter fullstack" id="project-nca">
-        <div class="project-art gov-art" aria-hidden="true"><span class="project-art-label">ENGINEERING WITHIN STRICT CONSTRAINTS.</span><span class="mock-note">Illustrative mockup. The client UI is under NDA.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+  <div class="wrap work-head reveal"><h2>Work that had to pass review.</h2><p class="lead">Four projects in depth, then everything else I have shipped or built.</p></div>
+  <article class="feat feat-nca" id="project-nca"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">National Cybersecurity Authority (NCA)<span>Saudi Arabia · Government application · Flutter</span></p><h3>The app was tested before its backend existed.</h3><p>A .NET 8 mock API mirrored 33 production endpoints, so an eight-person team could build and test attendance, leaves and visits early. I was the top contributor.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">33</bdi></dd><dt>endpoints mocked</dt></div><div><dd><bdi dir="ltr">45%</bdi></dd><dt>of 550+ commits</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="work/nca.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
+    <figure><div class="project-art gov-art" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">صباح الخير، سارة</div>
           <div class="ph-clock"><b>08:42</b><small>الأحد ١٤ ربيع الأول</small></div>
           <div class="ph-cta">تسجيل الحضور</div>
           <div class="ph-row"><i></i>طلب إجازة</div><div class="ph-row"><i></i>زيارة ميدانية</div><div class="ph-row"><i></i>كتالوج الخدمات</div>
-        </div></div><span class="project-art-bottom">NCA <b>FLUTTER / .NET</b></span></div>
-        <div class="proj-top"><div class="proj-ico">01 /</div></div>
-        <h3>National Cybersecurity Authority (NCA)</h3><div class="kind">Saudi Arabia · Government application · Flutter</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>An Arabic-first employee app for attendance, leaves, visits, and service requests, with the production backend still in development.</dd></div><div><dt>My contribution</dt><dd>Top contributor on an eight-person team (about 45% of 550+ commits). Built features with Cubit, Retrofit, and Microsoft Azure AD sign-in, plus a .NET 8 mock API mirroring 33 production endpoints.</dd></div><div><dt>Outcome</dt><dd>The team built and tested attendance, leave, visit, and service flows before the real backend was ready.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">.NET 8</span><span class="tag">Azure AD</span><span class="tag">API mocking</span></div>
-        <a class="case-link" href="work/nca.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal featured featured-hr" data-cat="flutter" id="project-felousy">
-        <div class="project-art hr-art" aria-hidden="true"><span class="project-art-label">SECURE INVESTING. END-TO-END DELIVERY.</span><span class="mock-note">Illustrative mockup. The client UI is under NDA.</span><div class="phone phone-art"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup. The client UI is under NDA.</figcaption></figure>
+  </div></article>
+  <article class="feat feat-felousy" id="project-felousy"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">Felousy<span>Smart investment platform · iOS &amp; Android</span></p><h3>Every penetration-test finding, fixed.</h3><p>An investment app with eKYC, funds and a wallet, behind SSL pinning, AES-GCM payload encryption and runtime protection. I led delivery as primary developer.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">580</bdi></dd><dt>unit tests</dt></div><div><dd><bdi dir="ltr">75</bdi></dd><dt>API endpoints</dt></div><div><dd><bdi dir="ltr">14</bdi></dd><dt>feature modules</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="work/felousy.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
+    <figure><div class="project-art hr-art" aria-hidden="true"><div class="phone phone-art"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">Portfolio value</div>
           <div class="ph-value"><b>EGP 248,300</b><small>▲ 4.2% this month</small></div>
           <svg class="ph-chart" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6" /><path class="fill" d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6 V40 H0Z" /></svg>
           <div class="ph-row"><i></i>Money market fund<em>+1.1%</em></div><div class="ph-row"><i></i>Equity fund<em>+6.8%</em></div><div class="ph-row"><i></i>Wallet<em>12,450</em></div>
-        </div></div><span class="project-art-bottom">Felousy <b>FINTECH / FLUTTER</b></span></div>
-        <div class="proj-top"><div class="proj-ico">02 /</div></div>
-        <h3>Felousy</h3><div class="kind">Smart investment platform · iOS &amp; Android</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>A secure mobile journey for eKYC onboarding, investing in funds, managing a wallet, and tracking portfolios.</dd></div><div><dt>My contribution</dt><dd>Led delivery as primary developer (about 80% of 700+ commits): 14 feature modules, 75 API endpoints, SSL pinning, AES-GCM payload encryption, runtime threat protection, and CI/CD.</dd></div><div><dt>Outcome</dt><dd>Fixed every finding from an independent mobile penetration test, with 580 unit tests across the data and domain layers.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC / Cubit</span><span class="tag">Clean Architecture</span><span class="tag">Mobile security</span><span class="tag">CI/CD</span><span class="tag">Firebase</span></div>
-        <a class="case-link" href="work/felousy.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-
-      <article class="proj reveal with-art" data-cat="gov native" id="project-ncgr">
-        <div class="project-art art-mini art-sky" aria-hidden="true"><span class="project-art-label">PROCUREMENT COMMITTEES, ON MOBILE.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">اجتماع لجنة الفحص</div><div class="ph-title">مناقصة ٤٢١٧</div><div class="ph-badge">التصويت مفتوح</div><div class="ph-field">الأعضاء<b>٧</b></div><div class="ph-bar" style="--w:71%"><i></i></div><div class="ph-small">موافق ٥ من ٧</div><div class="ph-cta">تسجيل التصويت</div><div class="ph-row"><i></i>محضر الاجتماع</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">03 /</div></div>
-        <h3>Etimad Government (NCGR)</h3><div class="kind">Saudi Ministry of Finance · Android</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>An Android app for NCGR, Saudi Ministry of Finance, where procurement committees manage meetings, vote on decisions, and review escalations and recommendations.</dd></div><div><dt>My contribution</dt><dd>Core contributor (367 commits) on a multi-module MVI codebase. Built the decisions list, meeting details (members, minutes, voting, attendance), meetings search and filters, and committee details, from use case to Compose UI.</dd></div><div><dt>Outcome</dt><dd>Fixed 20+ production bugs and reached 90% unit-test coverage with MockK.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">MVI</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov flutter" id="project-madar">
-        <div class="project-art art-mini art-violet" style="--tilt:5deg" aria-hidden="true"><span class="project-art-label">17 MODULES. ONE ARCHITECTURE.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup. The client UI is under NDA.</figcaption></figure>
+  </div></article>
+  <article class="feat feat-madar" id="project-madar"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">Madar HR Self-Service<span>Enterprise HR · Flutter rewrite</span></p><h3>An unmaintainable HR app, rebuilt from zero.</h3><p>I led the Flutter rewrite as primary developer: one architecture across every module, in Arabic and English, with biometric login and root detection.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">100+</bdi></dd><dt>screens</dt></div><div><dd><bdi dir="ltr">157</bdi></dd><dt>API endpoints</dt></div><div><dd><bdi dir="ltr">17</bdi></dd><dt>modules</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="work/madar.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
+    <figure><div class="project-art art-mini art-violet" style="--tilt:5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">مرحبًا، أحمد</div><div class="ph-title">خدماتي</div><div class="ph-grid"><div class="ph-tile"><i></i><span>الحضور</span></div><div class="ph-tile"><i></i><span>الإجازات</span></div><div class="ph-tile"><i></i><span>العمل الإضافي</span></div><div class="ph-tile"><i></i><span>المهام الرسمية</span></div></div><div class="ph-row"><i></i>طلباتي<em>٣</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">04 /</div></div>
-        <h3>Madar HR Self-Service</h3><div class="kind">Enterprise HR · Flutter rewrite</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>A legacy HR codebase that was no longer maintainable.</dd></div><div><dt>My contribution</dt><dd>Led the rewrite as primary developer (about 85% of 400+ commits), with separate common, domain, data, and di packages, Cubit per screen, and Retrofit.</dd></div><div><dt>Outcome</dt><dd>Designed and built 17 modules covering 100+ screens and 157 API endpoints, in Arabic and English with RTL, biometric login, and root detection.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC</span><span class="tag">Retrofit</span><span class="tag">get_it</span></div>
-        <a class="case-link" href="work/madar.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov native" id="project-tourism">
-        <div class="project-art art-mini art-sand" aria-hidden="true"><span class="project-art-label">20+ SERVICES IN ONE APP.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+  </div></article>
+  <article class="feat feat-kept" id="project-kept"><div class="wrap">
+    <div class="feat-text"><p class="feat-name">Kept<span>Product · Mac · iPhone · Android · Windows</span></p><h3>Copy on one device. Paste on another.</h3><p>My own clipboard product: native apps, a shared Swift package, the account and relay service, and the website. On the App Store for Mac and iPhone.</p>
+      <dl class="nums"><div><dd><bdi dir="ltr">4</bdi></dd><dt>platforms</dt></div><div><dd><bdi dir="ltr">7</bdi></dd><dt>languages</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="work/kept.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">App Store ↗</a><a href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↗</a></div></div>
+    <figure><div class="project-art art-mini art-violet"><img class="mac-panel" src="assets/kept/panel.webp" alt="Kept panel on the Mac" loading="lazy" decoding="async"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/kept/home.webp" alt="" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>Real app screenshot, demo data.</figcaption></figure>
+  </div></article>
+  <div class="wrap index">
+    <div class="index-head"><h2>More projects</h2><div class="filters" id="filters"><button class="filter active" data-f="all">All</button><button class="filter" data-f="gov">GovTech</button><button class="filter" data-f="flutter">Flutter</button><button class="filter" data-f="native">Native iOS / Android</button><button class="filter" data-f="fullstack">Full-stack</button></div></div>
+    <div class="index-grid">
+      <div class="rows">
+        <details class="row" id="project-ncgr" data-cat="gov native"><summary><b>Etimad Government (NCGR)</b><span>Saudi Ministry of Finance · Android</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sky" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
+          <div class="ph-greet">اجتماع لجنة الفحص</div><div class="ph-title">مناقصة ٤٢١٧</div><div class="ph-badge">التصويت مفتوح</div><div class="ph-field">الأعضاء<b>٧</b></div><div class="ph-bar" style="--w:71%"><i></i></div><div class="ph-small">موافق ٥ من ٧</div><div class="ph-cta">تسجيل التصويت</div><div class="ph-row"><i></i>محضر الاجتماع</div>
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>An Android app for NCGR, Saudi Ministry of Finance, where procurement committees manage meetings, vote on decisions, and review escalations and recommendations.</dd></div><div><dt>My contribution</dt><dd>Core contributor (367 commits) on a multi-module MVI codebase. Built the decisions list, meeting details (members, minutes, voting, attendance), meetings search and filters, and committee details, from use case to Compose UI.</dd></div><div><dt>Outcome</dt><dd>Fixed 20+ production bugs and reached 90% unit-test coverage with MockK.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">MVI</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span></div>
+          <div class="feat-links"></div></div></details>
+        <details class="row" id="project-tourism" data-cat="gov native"><summary><b>Ministry of Tourism</b><span>Saudi GovTech · Android · Employee super app</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sand" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">رحلة اليوم</div><div class="ph-title">الحافلة ١٢</div><div class="ph-field">المحطة التالية<b>البوابة ٣</b></div><div class="ph-bar" style="--w:62%"><i></i></div><div class="ph-cta">تأكيد الركوب</div><div class="ph-row"><i></i>نقاطي<em>1,240</em></div><div class="ph-row"><i></i>العروض</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">05 /</div></div>
-        <h3>Ministry of Tourism</h3><div class="kind">Saudi GovTech · Android · Employee super app</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>An employee super app bringing 20+ self-services into one Android app, behind Azure AD sign-in and Microsoft Intune.</dd></div><div><dt>My contribution</dt><dd>Built features end to end across 150 commits: bus transport (driver and passenger flows, live trip handling), gamification with leaderboards and invitations, offers with filters and search, and permissions. Also handled FCM tokens, maintenance mode, and fixes from the cybersecurity review.</dd></div><div><dt>Outcome</dt><dd>Shipped in production on Intune and standard flavors, released through Fastlane.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Hilt</span><span class="tag">RxJava 3</span><span class="tag">Paging 3</span><span class="tag">Intune MAM</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov native" id="project-dga">
-        <div class="project-art art-mini art-mint" style="--tilt:-5deg" aria-hidden="true"><span class="project-art-label">ONE WORKSPACE FOR EVERY EMPLOYEE.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>An employee super app bringing 20+ self-services into one Android app, behind Azure AD sign-in and Microsoft Intune.</dd></div><div><dt>My contribution</dt><dd>Built features end to end across 150 commits: bus transport (driver and passenger flows, live trip handling), gamification with leaderboards and invitations, offers with filters and search, and permissions. Also handled FCM tokens, maintenance mode, and fixes from the cybersecurity review.</dd></div><div><dt>Outcome</dt><dd>Shipped in production on Intune and standard flavors, released through Fastlane.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Hilt</span><span class="tag">RxJava 3</span><span class="tag">Paging 3</span><span class="tag">Intune MAM</span></div>
+          <div class="feat-links"></div></div></details>
+        <details class="row" id="project-dga" data-cat="gov native"><summary><b>Digital Government Authority (DGA)</b><span>Saudi GovTech · Android</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-mint" style="--tilt:-5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">بطاقة الموظف الرقمية</div><div class="ph-title">نورة</div><div class="ph-qr"><svg viewBox="0 0 21 21" shape-rendering="crispEdges"><rect x="0" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="0" y="8" width="1" height="1"/><rect x="0" y="9" width="1" height="1"/><rect x="0" y="14" width="1" height="1"/><rect x="0" y="15" width="1" height="1"/><rect x="0" y="16" width="1" height="1"/><rect x="0" y="17" width="1" height="1"/><rect x="0" y="18" width="1" height="1"/><rect x="0" y="19" width="1" height="1"/><rect x="0" y="20" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="1" y="9" width="1" height="1"/><rect x="1" y="10" width="1" height="1"/><rect x="1" y="11" width="1" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="1" y="14" width="1" height="1"/><rect x="1" y="20" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="2" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="3" y="9" width="1" height="1"/><rect x="3" y="12" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="4" y="9" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="0" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="8" y="9" width="1" height="1"/><rect x="8" y="15" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="8" y="17" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="10" y="20" width="1" height="1"/><rect x="11" y="0" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="11" y="8" width="1" height="1"/><rect x="11" y="9" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="11" y="19" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="12" y="0" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="13" y="8" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="13" y="20" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="14" y="14" width="1" height="1"/><rect x="14" y="17" width="1" height="1"/><rect x="14" y="18" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="0" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="16" y="0" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="16" y="12" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="0" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="17" y="8" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="17" y="10" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="17" y="15" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="0" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="19" y="0" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="19" y="18" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="20" y="0" width="1" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/></svg></div><div class="ph-row"><i></i>خدماتي</div><div class="ph-row"><i></i>صندوقي<em>٤</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">06 /</div></div>
-        <h3>Digital Government Authority (DGA)</h3><div class="kind">Saudi GovTech · Android</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>One workspace for DGA employees: service requests, inbox, news and media, policies, and a QR digital ID, in Arabic and English.</dd></div><div><dt>My contribution</dt><dd>Across 84 commits, built login with biometrics, settings, My Box, and paginated transactions, and redesigned the profile, digital ID card, and My Services with search and filters. Led a redesign sprint that moved grids to lists and fixed RTL alignment.</dd></div><div><dt>Outcome</dt><dd>Shipped in production (v1.0.21) with crash and search fixes.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Koin</span><span class="tag">Room</span><span class="tag">Paging 3</span><span class="tag">Media3</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="gov native" id="project-boe">
-        <div class="project-art art-mini art-indigo" style="--tilt:6deg" aria-hidden="true"><span class="project-art-label">PROFILE FEATURES, END TO END.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>One workspace for DGA employees: service requests, inbox, news and media, policies, and a QR digital ID, in Arabic and English.</dd></div><div><dt>My contribution</dt><dd>Across 84 commits, built login with biometrics, settings, My Box, and paginated transactions, and redesigned the profile, digital ID card, and My Services with search and filters. Led a redesign sprint that moved grids to lists and fixed RTL alignment.</dd></div><div><dt>Outcome</dt><dd>Shipped in production (v1.0.21) with crash and search fixes.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Compose</span><span class="tag">Koin</span><span class="tag">Room</span><span class="tag">Paging 3</span><span class="tag">Media3</span></div>
+          <div class="feat-links"></div></div></details>
+        <details class="row" id="project-boe" data-cat="gov native"><summary><b>BOE Saudi regulations</b><span>Saudi GovTech · Android · Team contribution</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-indigo" style="--tilt:6deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-avatar"></div><div class="ph-title ph-center">الملف الشخصي</div><div class="ph-field">الاسم<b>محمد</b></div><div class="ph-field">البريد<b dir="ltr">m•••@mail.com</b></div><div class="ph-cta">حفظ التغييرات</div><div class="ph-row"><i></i>تغيير كلمة المرور</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">07 /</div><div class="proj-links"><a href="https://play.google.com/store/apps/details?id=com.gov.sa.boe" target="_blank" rel="noopener">Google Play ↗</a></div></div>
-        <h3>BOE Saudi regulations</h3><div class="kind">Saudi GovTech · Android · Team contribution</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>An Arabic and English Android app for BOE’s Saudi regulations service, built by a small team on a modular app, domain, data and di structure.</dd></div><div><dt>My contribution</dt><dd>Built the user-profile features: the user-info screen, updating user details, and change password. Each one spans the Compose screen, ViewModel states and events, use cases, repositories, Retrofit services and Koin wiring.</dd></div><div><dt>Outcome</dt><dd>Signed-in users can view and edit their profile and change their password in both languages.</dd></div></dl>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Koin</span><span class="tag">Retrofit</span></div>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter" id="project-wirdi">
-        <div class="project-art art-mini art-emerald" style="--tilt:-5deg"><span class="project-art-label" aria-hidden="true">QURAN, PRAYER AND YOUR WIRD. ONE APP.</span><span class="mock-note">Real app screenshot, dark mode.</span><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/wirdi/home.webp?v=2.0" alt="Wirdi home screen in dark mode" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
-        <div class="proj-top"><div class="proj-ico">08 /</div><div class="proj-links"><a href="https://github.com/AymanOmara/wirdi/releases/latest" target="_blank" rel="noopener">Android APK ↗</a></div></div>
-        <h3>Wirdi</h3><div class="kind">Personal product · Flutter · iOS &amp; Android</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>One app for a daily wird: awrad and adhkar by need, the Quran to read, listen to, memorize and study with tafsir, and prayer times with the adhan, in Arabic and English.</dd></div><div><dt>My contribution</dt><dd>Designed and built it alone (663 of 786 commits) on separate common, domain, data and di packages, plus a native Android plugin that plays the full adhan on time even when the app is closed, home-screen widgets in Kotlin and SwiftUI, and on-device recitation checking.</dd></div><div><dt>Outcome</dt><dd>Redesigned across 28 feature modules, from a Mushaf reader, memorization plan and Ramadan mode to a tasbih, the qibla, zakat and Hajj tools and background recitations, in light and dark themes, backed by 1,700+ automated tests.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Kotlin</span><span class="tag">Notifications</span><span class="tag">RTL</span></div>
-        <a class="case-link" href="work/wirdi.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter native" id="project-adaptive-liquid-glass">
-        <div class="project-art art-mini art-glass" style="--tilt:-5deg"><span class="project-art-label" aria-hidden="true">iOS 26 LIQUID GLASS FOR FLUTTER. ONE API.</span><span class="mock-note">Real screenshot, iPhone 17 Pro, iOS 26.4.</span><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/adaptive-liquid-glass/controls-dark.webp" alt="Glass search field, segmented control, toggles, slider and buttons in dark mode" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
-        <div class="proj-top"><div class="proj-ico">09 /</div><div class="proj-links"><a href="https://pub.dev/packages/adaptive_liquid_glass" target="_blank" rel="noopener">pub.dev ↗</a><a href="https://github.com/AymanOmara/adaptive_liquid_glass" target="_blank" rel="noopener">GitHub ↗</a></div></div>
-        <h3>adaptive_liquid_glass</h3><div class="kind">Open-source Flutter package · iOS &amp; Android</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>Flutter apps had no way to match iOS 26’s Liquid Glass without branching on platform, and no way to prove the result actually looked like SwiftUI.</dd></div><div><dt>My contribution</dt><dd>Designed and built the package solo: SwiftUI’s native glass on iOS 26, a fragment-shader fallback for older iOS, and Material 3 on Android, behind one API with 40+ glass components and a measurement pipeline that scores every scene against SwiftUI.</dd></div><div><dt>Outcome</dt><dd>75 of 75 scenes at parity with SwiftUI on the native path and every shader scene at SSIM ≥ 0.95, RTL-safe throughout, with 700+ tests. Published on pub.dev.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Swift</span><span class="tag">GLSL shaders</span><span class="tag">Material 3</span><span class="tag">RTL</span><span class="tag">Open source</span></div>
-        <a class="case-link" href="work/adaptive-liquid-glass.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter" id="project-nextlearning">
-        <div class="project-art art-mini art-rose" aria-hidden="true"><span class="project-art-label">BUILT SOLO, FROM FIGMA TO RELEASE.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>An Arabic and English Android app for BOE’s Saudi regulations service, built by a small team on a modular app, domain, data and di structure.</dd></div><div><dt>My contribution</dt><dd>Built the user-profile features: the user-info screen, updating user details, and change password. Each one spans the Compose screen, ViewModel states and events, use cases, repositories, Retrofit services and Koin wiring.</dd></div><div><dt>Outcome</dt><dd>Signed-in users can view and edit their profile and change their password in both languages.</dd></div></dl>
+          <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Koin</span><span class="tag">Retrofit</span></div>
+          <div class="feat-links"><a href="https://play.google.com/store/apps/details?id=com.gov.sa.boe" target="_blank" rel="noopener">Google Play ↗</a></div></div></details>
+        <details class="row" id="project-wirdi" data-cat="flutter"><summary><b>Wirdi</b><span>Personal product · Flutter · iOS &amp; Android</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-emerald" style="--tilt:-5deg"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/wirdi/home.webp?v=2.0" alt="Wirdi home screen in dark mode" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>Real app screenshot, dark mode.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>One app for a daily wird: awrad and adhkar by need, the Quran to read, listen to, memorize and study with tafsir, and prayer times with the adhan, in Arabic and English.</dd></div><div><dt>My contribution</dt><dd>Designed and built it alone (663 of 786 commits) on separate common, domain, data and di packages, plus a native Android plugin that plays the full adhan on time even when the app is closed, home-screen widgets in Kotlin and SwiftUI, and on-device recitation checking.</dd></div><div><dt>Outcome</dt><dd>Redesigned across 28 feature modules, from a Mushaf reader, memorization plan and Ramadan mode to a tasbih, the qibla, zakat and Hajj tools and background recitations, in light and dark themes, backed by 1,700+ automated tests.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Kotlin</span><span class="tag">Notifications</span><span class="tag">RTL</span></div>
+          <div class="feat-links"><a href="work/wirdi.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://github.com/AymanOmara/wirdi/releases/latest" target="_blank" rel="noopener">Android APK ↗</a></div></div></details>
+        <details class="row" id="project-adaptive-liquid-glass" data-cat="flutter native"><summary><b>adaptive_liquid_glass</b><span>Open-source Flutter package · iOS &amp; Android</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-glass" style="--tilt:-5deg"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/adaptive-liquid-glass/controls-dark.webp" alt="Glass search field, segmented control, toggles, slider and buttons in dark mode" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>Real screenshot, iPhone 17 Pro, iOS 26.4.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>Flutter apps had no way to match iOS 26’s Liquid Glass without branching on platform, and no way to prove the result actually looked like SwiftUI.</dd></div><div><dt>My contribution</dt><dd>Designed and built the package solo: SwiftUI’s native glass on iOS 26, a fragment-shader fallback for older iOS, and Material 3 on Android, behind one API with 40+ glass components and a measurement pipeline that scores every scene against SwiftUI.</dd></div><div><dt>Outcome</dt><dd>75 of 75 scenes at parity with SwiftUI on the native path and every shader scene at SSIM ≥ 0.95, RTL-safe throughout, with 700+ tests. Published on pub.dev.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Swift</span><span class="tag">GLSL shaders</span><span class="tag">Material 3</span><span class="tag">RTL</span><span class="tag">Open source</span></div>
+          <div class="feat-links"><a href="work/adaptive-liquid-glass.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://pub.dev/packages/adaptive_liquid_glass" target="_blank" rel="noopener">pub.dev ↗</a><a href="https://github.com/AymanOmara/adaptive_liquid_glass" target="_blank" rel="noopener">GitHub ↗</a></div></div></details>
+        <details class="row" id="project-nextlearning" data-cat="flutter"><summary><b>Next Learning</b><span>Client project · Learning platform · Flutter</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-rose" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">استكشف</div><div class="ph-field">ابحث عن دورة<b>⌕</b></div><div class="ph-chips"><span class="on">الكل</span><span>برمجة</span><span>تصميم</span></div><div class="ph-row"><i></i>أساسيات Flutter<em>4.8</em></div><div class="ph-row"><i></i>تصميم الواجهات<em>4.6</em></div><div class="ph-row"><i></i>إدارة المشاريع<em>4.7</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">10 /</div></div>
-        <h3>Next Learning</h3><div class="kind">Client project · Learning platform · Flutter</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>A mobile client for a course platform: browsing categories and training providers, searching and filtering courses, course details, and learner requests, built from a Figma design against an existing API.</dd></div><div><dt>My contribution</dt><dd>Built the app alone (all 85 commits) on separate common, domain, data and di packages, with a Cubit per screen, get_it, Retrofit, and an event bus that links the filter drawer to search.</dd></div><div><dt>Outcome</dt><dd>Guest browsing and sign-in, two-step registration and an interests flow, home, explore with a 10-filter search, six-tab course details, requests, profile editing and change password, in Arabic and English.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Retrofit</span><span class="tag">RTL</span></div>
-        <a class="case-link" href="work/next-learning.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter fullstack" id="project-rahtk">
-        <div class="project-art art-mini art-lime" style="--tilt:5deg" aria-hidden="true"><span class="project-art-label">SHOP, PAY, GET REMINDED.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>A mobile client for a course platform: browsing categories and training providers, searching and filtering courses, course details, and learner requests, built from a Figma design against an existing API.</dd></div><div><dt>My contribution</dt><dd>Built the app alone (all 85 commits) on separate common, domain, data and di packages, with a Cubit per screen, get_it, Retrofit, and an event bus that links the filter drawer to search.</dd></div><div><dt>Outcome</dt><dd>Guest browsing and sign-in, two-step registration and an interests flow, home, explore with a 10-filter search, six-tab course details, requests, profile editing and change password, in Arabic and English.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">Cubit</span><span class="tag">get_it</span><span class="tag">Retrofit</span><span class="tag">RTL</span></div>
+          <div class="feat-links"><a href="work/next-learning.html">Read the case study <span aria-hidden="true">→</span></a></div></div></details>
+        <details class="row" id="project-rahtk" data-cat="flutter fullstack"><summary><b>Rahtk</b><span>Full-stack e-commerce</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-lime" style="--tilt:5deg" aria-hidden="true"><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">Your cart</div><div class="ph-title">3 items</div><div class="ph-row"><i></i>Coffee beans<em>320</em></div><div class="ph-row"><i></i>Filter papers<em>45</em></div><div class="ph-field">Remind me<b>Every 30 days</b></div><div class="ph-cta">Checkout</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">11 /</div><div class="proj-links"><a href="https://github.com/AymanOmara/rahtk-mobile" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/AymanOmara/rahtk" target="_blank" rel="noopener">API ↗</a></div></div>
-        <h3>Rahtk</h3><div class="kind">Full-stack e-commerce</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>An e-commerce product spanning mobile shopping, payments, and purchase reminders.</dd></div><div><dt>My contribution</dt><dd>Built the Flutter client and .NET 8 API with EF Core, Hangfire, and Firebase.</dd></div><div><dt>Outcome</dt><dd>Connected product browsing, addresses, payment options, scheduled reminders, and push notifications.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">.NET 8</span><span class="tag">EF Core</span><span class="tag">Firebase</span></div>
-        <a class="case-link" href="work/rahtk.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="flutter fullstack" id="project-ibnsina">
-        <div class="project-art art-mini art-sky" aria-hidden="true"><span class="project-art-label">REBUILT FROM XAMARIN IN FLUTTER.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>An e-commerce product spanning mobile shopping, payments, and purchase reminders.</dd></div><div><dt>My contribution</dt><dd>Built the Flutter client and .NET 8 API with EF Core, Hangfire, and Firebase.</dd></div><div><dt>Outcome</dt><dd>Connected product browsing, addresses, payment options, scheduled reminders, and push notifications.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">.NET 8</span><span class="tag">EF Core</span><span class="tag">Firebase</span></div>
+          <div class="feat-links"><a href="work/rahtk.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://github.com/AymanOmara/rahtk-mobile" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/AymanOmara/rahtk" target="_blank" rel="noopener">API ↗</a></div></div></details>
+        <details class="row" id="project-ibnsina" data-cat="flutter fullstack"><summary><b>Ibn Sina</b><span>Legacy rewrite · Mobile + web dashboard + API</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sky" aria-hidden="true"><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">Good evening</div><div class="ph-field">Search products<b>⌕</b></div><div class="ph-grid"><div class="ph-tile"><i></i><span>Vitamins</span></div><div class="ph-tile"><i></i><span>Skin care</span></div><div class="ph-tile"><i></i><span>Baby care</span></div><div class="ph-tile"><i></i><span>Offers</span></div></div><div class="ph-row"><i></i>My orders<em>2</em></div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">12 /</div><div class="proj-links"><a href="https://github.com/AymanOmara/ibn_sina_flutter" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/AymanOmara/sina_dashboard" target="_blank" rel="noopener">Dashboard ↗</a></div></div>
-        <h3>Ibn Sina</h3><div class="kind">Legacy rewrite · Mobile + web dashboard + API</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>A legacy Xamarin (C#) app the store kept rejecting, even after I fixed its bugs.</dd></div><div><dt>My contribution</dt><dd>Rebuilt the app from scratch in Flutter, built a Flutter web dashboard for the client, and contributed to the ASP.NET Core backend.</dd></div><div><dt>Outcome</dt><dd>A maintainable Flutter app replaced the rejected one, alongside its dashboard and API.</dd></div></dl>
-        <div class="tags"><span class="tag">Xamarin → Flutter</span><span class="tag">Flutter Web</span><span class="tag">ASP.NET Core</span></div>
-        <a class="case-link" href="work/ibn-sina.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="proj reveal with-art" data-cat="native" id="project-kept">
-        <div class="project-art art-mini art-violet" style="--tilt:-5deg" aria-hidden="true"><span class="project-art-label">COPY HERE. PASTE THERE.</span><span class="mock-note">Real app screenshot, demo data.</span><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/kept/home.webp" alt="" width="600" height="1304" loading="lazy" decoding="async"></div></div></div>
-        <div class="proj-top"><div class="proj-ico">13 /</div><div class="proj-links"><a href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">App Store ↗</a><a href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↗</a></div></div>
-        <h3>Kept</h3><div class="kind">Product · Mac · iPhone · Android · Windows</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>What you copy on one device does not reach the other, and clipboard history can hold sensitive data.</dd></div><div><dt>My contribution</dt><dd>Built the Mac, iPhone, Android and Windows apps, the shared Swift package, the account and relay service, and the website.</dd></div><div><dt>Outcome</dt><dd>On the App Store for Mac and iPhone in seven languages, with a Windows beta.</dd></div></dl>
-        <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Kotlin</span><span class="tag">C#</span><span class="tag">Cloudflare Workers</span></div>
-        <a class="case-link" href="work/kept.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-
-      <article class="proj reveal with-art" data-cat="flutter" id="project-hojozat">
-        <div class="project-art art-mini art-sand" style="--tilt:-5deg" aria-hidden="true"><span class="project-art-label">TWO APPS, ONE BACKEND.</span><span class="mock-note">Illustrative mockup.</span><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>A legacy Xamarin (C#) app the store kept rejecting, even after I fixed its bugs.</dd></div><div><dt>My contribution</dt><dd>Rebuilt the app from scratch in Flutter, built a Flutter web dashboard for the client, and contributed to the ASP.NET Core backend.</dd></div><div><dt>Outcome</dt><dd>A maintainable Flutter app replaced the rejected one, alongside its dashboard and API.</dd></div></dl>
+          <div class="tags"><span class="tag">Xamarin → Flutter</span><span class="tag">Flutter Web</span><span class="tag">ASP.NET Core</span></div>
+          <div class="feat-links"><a href="work/ibn-sina.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://github.com/AymanOmara/ibn_sina_flutter" target="_blank" rel="noopener">App ↗</a><a href="https://github.com/AymanOmara/sina_dashboard" target="_blank" rel="noopener">Dashboard ↗</a></div></div></details>
+        <details class="row" id="project-hojozat" data-cat="flutter"><summary><b>Hojozat</b><span>Reservations · Kuwait · Customer + admin apps</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-sand" style="--tilt:-5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
           <div class="ph-status"><span>9:41</span><span>●●●</span></div>
           <div class="ph-greet">حجز جديد</div><div class="ph-title">شاليه الخيران</div><div class="ph-field">الوصول<b>الخميس ١٢</b></div><div class="ph-field">المغادرة<b>السبت ١٤</b></div><div class="ph-cta">تأكيد الحجز</div><div class="ph-row"><i></i>مسح رمز QR</div>
-        </div></div></div>
-        <div class="proj-top"><div class="proj-ico">14 /</div></div>
-        <h3>Hojozat</h3><div class="kind">Reservations · Kuwait · Customer + admin apps</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>Chalet owners and their customers needed to book, pay for, and check in reservations across two apps on a shared backend.</dd></div><div><dt>My contribution</dt><dd>Took over both Flutter apps from an agency codebase and made nearly all later commits (80 of 81 and 37 of 38): rebuilt reservation and payment flows, a custom availability calendar, push notifications, and QR check-in for owners.</dd></div><div><dt>Outcome</dt><dd>Shipped the December 2023 production releases, turned the customer app into three branded apps, then added free reservations and server-driven client forms.</dd></div></dl>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">FCM</span><span class="tag">Arabic / English</span></div>
-        <a class="case-link" href="work/hojozat.html">Read the case study <span aria-hidden="true">→</span></a>
-      </article>
-
-      <article class="proj reveal with-art" data-cat="fullstack" id="project-perfectorder">
-        <div class="project-art art-mini art-lime" style="--tilt:3deg" aria-hidden="true"><span class="project-art-label">ORDERS IN SYNC, IN REAL TIME.</span><span class="mock-note">Illustrative mockup.</span><div class="mac"><div class="mac-bar"><i></i><i></i><i></i><span>Orders · live</span></div><div class="mac-body"><div class="mac-row"><b>#1042</b>Table 4<span class="st live">Preparing</span></div><div class="mac-row on"><b>#1043</b>Pickup<span class="st live">Collected</span></div><div class="mac-row"><b>#1039</b>Table 9<span class="st">Closed</span></div><div class="mac-row"><b>#1044</b>Delivery<span class="st">New</span></div><div class="mac-row">SignalR connected<em>● live</em></div></div></div></div>
-        <div class="proj-top"><div class="proj-ico">15 /</div></div>
-        <h3>PerfectOrder</h3><div class="kind">Order management · .NET proof of concept</div>
-        <dl class="project-story"><div><dt>Challenge</dt><dd>Explore collaborative order management with real-time updates and a structured order lifecycle.</dd></div><div><dt>My contribution</dt><dd>Built an ASP.NET Core API with EF Core, SQL Server, SignalR, and MediatR, using a feature-based architecture and repository pattern.</dd></div><div><dt>Outcome</dt><dd>Created a proof of concept with synchronized order updates, image handling, and a workflow from collection to closure.</dd></div></dl>
-        <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SignalR</span><span class="tag">MediatR</span></div>
-      </article>
+        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>Chalet owners and their customers needed to book, pay for, and check in reservations across two apps on a shared backend.</dd></div><div><dt>My contribution</dt><dd>Took over both Flutter apps from an agency codebase and made nearly all later commits (80 of 81 and 37 of 38): rebuilt reservation and payment flows, a custom availability calendar, push notifications, and QR check-in for owners.</dd></div><div><dt>Outcome</dt><dd>Shipped the December 2023 production releases, turned the customer app into three branded apps, then added free reservations and server-driven client forms.</dd></div></dl>
+          <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">FCM</span><span class="tag">Arabic / English</span></div>
+          <div class="feat-links"><a href="work/hojozat.html">Read the case study <span aria-hidden="true">→</span></a></div></div></details>
+        <details class="row" id="project-perfectorder" data-cat="fullstack"><summary><b>PerfectOrder</b><span>Order management · .NET proof of concept</span><i aria-hidden="true"></i></summary><div class="row-body">
+          <figure><div class="project-art art-mini art-lime" style="--tilt:3deg" aria-hidden="true"><div class="mac"><div class="mac-bar"><i></i><i></i><i></i><span>Orders · live</span></div><div class="mac-body"><div class="mac-row"><b>#1042</b>Table 4<span class="st live">Preparing</span></div><div class="mac-row on"><b>#1043</b>Pickup<span class="st live">Collected</span></div><div class="mac-row"><b>#1039</b>Table 9<span class="st">Closed</span></div><div class="mac-row"><b>#1044</b>Delivery<span class="st">New</span></div><div class="mac-row">SignalR connected<em>● live</em></div></div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+          <dl class="project-story"><div><dt>Challenge</dt><dd>Explore collaborative order management with real-time updates and a structured order lifecycle.</dd></div><div><dt>My contribution</dt><dd>Built an ASP.NET Core API with EF Core, SQL Server, SignalR, and MediatR, using a feature-based architecture and repository pattern.</dd></div><div><dt>Outcome</dt><dd>Created a proof of concept with synchronized order updates, image handling, and a workflow from collection to closure.</dd></div></dl>
+          <div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SignalR</span><span class="tag">MediatR</span></div>
+          <div class="feat-links"></div></div></details>
+      </div>
+      <div class="stage" id="stage" aria-hidden="true"></div>
     </div>
   </div>
 </section>
 
 <section id="about" class="tinted">
   <div class="wrap reveal">
-    <div class="eyebrow">02 / ABOUT ME</div>
     <h2>From native iOS to full product delivery.</h2>
     <div class="about-grid">
       <div>
@@ -255,10 +208,10 @@
         <p>I try to unblock teams early. When the NCA backend wasn't ready, I built a mock API so the app could keep moving. I build security in before a penetration test has to find it, and I lay out Arabic screens right-to-left from the start instead of patching them later. I'm looking for a team where I can own mobile architecture and help others ship.</p>
       </div>
       <div class="pill-list">
-        <div class="pill"><span class="ico">01</span><div><h3>Clean Architecture</h3><p>Layered, testable code that's still easy to change two years later.</p></div></div>
-        <div class="pill"><span class="ico">02</span><div><h3>RTL &amp; localization</h3><p>Arabic and English apps built RTL from the start.</p></div></div>
-        <div class="pill"><span class="ico">03</span><div><h3>Full product ownership</h3><p>Design handoff → mobile → API → dashboard → store release.</p></div></div>
-        <div class="pill"><span class="ico">04</span><div><h3>Quality</h3><p>Unit tests with MockK and bloc_test, coverage tracking, code review.</p></div></div>
+        <div class="pill"><div><h3>Clean Architecture</h3><p>Layered, testable code that's still easy to change two years later.</p></div></div>
+        <div class="pill"><div><h3>RTL &amp; localization</h3><p>Arabic and English apps built RTL from the start.</p></div></div>
+        <div class="pill"><div><h3>Full product ownership</h3><p>Design handoff → mobile → API → dashboard → store release.</p></div></div>
+        <div class="pill"><div><h3>Quality</h3><p>Unit tests with MockK and bloc_test, coverage tracking, code review.</p></div></div>
       </div>
     </div>
   </div>
@@ -267,85 +220,60 @@
 <section id="experience">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow">03 / THE JOURNEY</div>
       <h2>Teams I’ve built with.</h2>
       <p class="lead">5+ years across product companies, agencies, and freelance work. Part-time and independent work are labeled below.</p>
     </div>
-    <div class="timeline">
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>Mobile &amp; Software Developer</h3><div class="co">Freelance</div></div><div class="meta">Apr 2024 – Present<br>Remote · Independent work alongside employed roles</div></div>
+    <div class="roles">
+      <details class="role"><summary><b>Freelance</b><span>Mobile &amp; Software Developer</span><time>Apr 2024 – Present</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Remote · Independent work alongside employed roles</p>
         <ul>
           <li>Build and maintain Flutter apps for Android and iOS for clients across the region.</li>
           <li>Build <strong>.NET</strong> backends and integrate them with the mobile apps.</li>
           <li>Run several client projects at once, from requirements through delivery.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Hilt</span><span class="tag">ASP.NET Core</span></div>
-      </div></div>
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>Senior Mobile Developer</h3><div class="co">2P Perfect Presentation</div></div><div class="meta">Apr 2026 – Jun 2026<br>Giza, Egypt · On-site</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Hilt</span><span class="tag">ASP.NET Core</span></div></div></details>
+      <details class="role"><summary><b>2P Perfect Presentation</b><span>Senior Mobile Developer</span><time>Apr 2026 – Jun 2026</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Giza, Egypt · On-site</p>
         <ul>
           <li>Architected <strong>perfect_logger</strong>, a custom Flutter library built on Dio and SignalR that centralizes production observability and real-time error tracking.</li>
           <li>Led key ERP mobile features, fixing critical bugs and refactoring legacy code with the UI/UX and business analysis teams.</li>
           <li>Built real-time features for enterprise chat apps with <strong>SignalR</strong>, keeping events in sync across mobile clients with low latency.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">SignalR</span><span class="tag">Dio</span><span class="tag">ERP</span></div>
-      </div></div>
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>Senior Mobile Developer</h3><div class="co">Sure Global Technology</div></div><div class="meta">Oct 2023 – Apr 2026<br>Cairo, Egypt · On-site</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">SignalR</span><span class="tag">Dio</span><span class="tag">ERP</span></div></div></details>
+      <details class="role" open><summary><b>Sure Global Technology</b><span>Senior Mobile Developer</span><time>Oct 2023 – Apr 2026</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Cairo, Egypt · On-site</p>
         <ul>
           <li>Rebuilt the <strong>Madar HR self-service app</strong> from scratch in Flutter after judging the legacy code unmaintainable. As primary developer, designed and built <strong>17 modules</strong> (attendance, leaves, overtime, business missions, transfers, training, certificates and more) on modular Clean Architecture: 100+ screens, 157 API endpoints and about 80K lines of code.</li>
           <li>Core contributor to <strong>Etimad Government</strong>, the NCGR Android app for the Saudi Ministry of Finance (367 commits): decisions, meetings and committee screens in Jetpack Compose with MVI, Paging 3 and Hilt, reaching <strong>90% unit-test coverage</strong> with MockK.</li>
           <li>Built the bus transport, gamification, offers and permissions features in the <strong>Ministry of Tourism</strong> employee super app (Azure AD, Intune), and delivered login, profile, digital ID, My Services and My Box in the <strong>Digital Government Authority (DGA)</strong> app. Contributed user-profile features to the <strong>BOE</strong> Android app.</li>
           <li>Top contributor to the <strong>NCA</strong> employee app in Flutter (Azure AD sign-in, attendance, leaves, visits, service catalogs), and built a .NET 8 mock API mirroring 33 production endpoints so the team could test before the real backend was ready.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC</span><span class="tag">Jetpack Compose</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span><span class="tag">.NET</span></div>
-      </div></div>
-
-
-      <div class="job reveal"><div class="job-card"><div class="job-head"><div><h3>Senior Flutter Developer</h3><div class="co">PFI · Felousy</div></div><div class="meta">Oct 2024 – Present<br>Remote · Part-time</div></div><ul><li>Led delivery of the investment app as primary developer (about 80% of 700+ commits): eKYC onboarding with a liveness selfie, funds, orders, wallet deposits and withdrawals, and notifications, on modular Dart packages with BLoC/Cubit.</li><li>Hardened the app with SSL pinning, AES-256-GCM payload encryption, freeRASP runtime protection, root detection, biometrics, and secure token storage, then fixed every finding from an independent penetration test.</li><li>Wrote 580 unit tests across the data and domain layers.</li><li>Set up CI/CD in GitHub Actions, Jenkins, and Azure DevOps with dev/prod flavors, obfuscated release builds, and Firebase App Distribution.</li></ul><div class="tags"><span class="tag">Flutter</span><span class="tag">Security</span><span class="tag">CI/CD</span><span class="tag">Part-time</span></div></div></div>
-
-      <div class="job reveal"><div class="job-card">
-        <div class="job-head"><div><h3>Mobile Application Developer</h3><div class="co">Deals</div></div><div class="meta">Apr 2023 – Feb 2024<br>Kuwait · Remote · Part-time</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">BLoC</span><span class="tag">Jetpack Compose</span><span class="tag">Hilt</span><span class="tag">Paging 3</span><span class="tag">MockK</span><span class="tag">.NET</span></div></div></details>
+      <details class="role"><summary><b>PFI · Felousy</b><span>Senior Flutter Developer</span><time>Oct 2024 – Present</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Remote · Part-time</p>
+        <ul><li>Led delivery of the investment app as primary developer (about 80% of 700+ commits): eKYC onboarding with a liveness selfie, funds, orders, wallet deposits and withdrawals, and notifications, on modular Dart packages with BLoC/Cubit.</li><li>Hardened the app with SSL pinning, AES-256-GCM payload encryption, freeRASP runtime protection, root detection, biometrics, and secure token storage, then fixed every finding from an independent penetration test.</li><li>Wrote 580 unit tests across the data and domain layers.</li><li>Set up CI/CD in GitHub Actions, Jenkins, and Azure DevOps with dev/prod flavors, obfuscated release builds, and Firebase App Distribution.</li></ul>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Security</span><span class="tag">CI/CD</span><span class="tag">Part-time</span></div></div></details>
+      <details class="role"><summary><b>Deals</b><span>Mobile Application Developer</span><time>Apr 2023 – Feb 2024</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Kuwait · Remote · Part-time</p>
         <ul>
           <li>Took over <strong>Hojozat</strong>, a pair of Flutter apps (customer and business admin) on a shared backend, and shipped the first production release of both in December 2023.</li>
           <li>Built reservation, order, and payment flows, Firebase push notifications, and a QR scanner for owners, then delivered new requirements such as free reservations.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">Firebase</span><span class="tag">Bookings</span></div>
-      </div></div>
-
-      <details class="older-roles reveal">
-        <summary>Earlier roles <span>Celltek · Arab Resource Group · Ebdaa, 2021–2023</span></summary>
-      <div class="job"><div class="job-card">
-        <div class="job-head"><div><h3>Senior Software Engineer</h3><div class="co">Celltek</div></div><div class="meta">Feb 2023 – Aug 2023<br>Cairo, Egypt · On-site</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">GetX</span><span class="tag">Firebase</span><span class="tag">Bookings</span></div></div></details>
+      <details class="role"><summary><b>Celltek</b><span>Senior Software Engineer</span><time>Feb 2023 – Aug 2023</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Cairo, Egypt · On-site</p>
         <ul>
           <li>Developed 2 production Flutter applications.</li>
           <li>Built a Messenger chatbot in JavaScript for automated customer support, and a responsive vanilla-JS website.</li>
         </ul>
-        <div class="tags"><span class="tag">Flutter</span><span class="tag">JavaScript</span></div>
-      </div></div>
-
-      <div class="job"><div class="job-card">
-        <div class="job-head"><div><h3>Software Engineer</h3><div class="co">Arab Resource Group</div></div><div class="meta">Aug 2021 – Feb 2023<br>Cairo, Egypt · On-site</div></div>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">JavaScript</span></div></div></details>
+      <details class="role"><summary><b>Arab Resource Group</b><span>Software Engineer</span><time>Aug 2021 – Feb 2023</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Cairo, Egypt · On-site</p>
         <ul>
           <li>Designed, built and published iOS and Android apps, including the <strong>RINO self-service iOS app</strong>, which I built as sole developer in UIKit and Alamofire. Also supported the Android developers on the team.</li>
           <li>Built a <strong>Flutter desktop POS</strong> app for the company.</li>
           <li>Managed Azure deployments with a focus on cost, and maintained the company's .NET projects.</li>
         </ul>
-        <div class="tags"><span class="tag">UIKit</span><span class="tag">Android</span><span class="tag">Flutter Desktop</span><span class="tag">Azure</span><span class="tag">.NET</span></div>
-      </div></div>
-
-      <div class="job"><div class="job-card">
-        <div class="job-head"><div><h3>iOS Trainee</h3><div class="co">Ebdaa Digital Technology</div></div><div class="meta">Jul 2021 – Aug 2021<br>Qatar · Internship</div></div>
-        <div class="tags tags-flush"><span class="tag">iOS</span><span class="tag">Swift</span></div>
-      </div></div>
-      </details>
+        <div class="tags"><span class="tag">UIKit</span><span class="tag">Android</span><span class="tag">Flutter Desktop</span><span class="tag">Azure</span><span class="tag">.NET</span></div></div></details>
+      <details class="role"><summary><b>Ebdaa Digital Technology</b><span>iOS Trainee</span><time>Jul 2021 – Aug 2021</time><i aria-hidden="true"></i></summary><div class="role-body"><p>Qatar · Internship</p>
+        
+        <div class="tags tags-flush"><span class="tag">iOS</span><span class="tag">Swift</span></div></div></details>
     </div>
 
-    <div class="job reveal">
-      <div class="eyebrow">Education</div>
+    <div class="job edu reveal">
       <div class="job-head"><div><h3>Bachelor of Information Systems</h3><div class="co">Misr University for Science and Technology</div><p class="lead">Faculty of Business Administration</p></div><div class="meta">2016 – 2020</div></div>
     </div>
   </div>
@@ -354,7 +282,6 @@
 <section id="skills" class="tinted">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow">04 / TOOLS OF THE TRADE</div>
       <h2>Skills I use in production.</h2>
     </div>
     <div class="skills">
@@ -372,7 +299,6 @@
   <div class="wrap">
     <div class="gh-head reveal">
       <div>
-        <div class="eyebrow">05 / BUILDING IN THE OPEN</div>
         <h2>Explore the code.</h2>
         <p class="lead">A curated selection of my mobile, desktop, and backend repositories. Each one shows a different part of how I build.</p>
       </div>
@@ -385,7 +311,6 @@
 <section id="contact">
   <div class="wrap">
     <div class="contact-box reveal">
-      <div class="eyebrow">HAVE SOMETHING IN MIND?</div>
       <h2>What will we build next?</h2>
       <p class="lead">Open to senior or lead mobile roles and freelance projects in Flutter, Android, iOS, or a full product with a .NET backend.</p>
       <p class="contact-location">Based in Cairo, Egypt · <span id="cairo-time">Africa/Cairo time zone</span></p>
@@ -409,6 +334,7 @@
   </div>
 </footer>
 
+<script src="redesign.js" defer></script>
 <script src="script.js" defer></script>
 <script src="universe.js" defer></script>
 </body>

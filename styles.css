@@ -1217,3 +1217,5 @@ html[lang="ar"] h2, html[lang="ar"] .introduction h2, html[lang="ar"] .contact-b
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } .split .shot-frame { max-width: 320px; } }
 .case-video { background: #1c1c1e; }
 .case-video video { display: block; width: 100%; height: auto; border-radius: 4px 4px 0 0; }
+/* Same navigation and button size on every page. */
+.links a, .btn { font-size: 14px; }
