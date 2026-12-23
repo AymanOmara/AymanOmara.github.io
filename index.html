@@ -25,7 +25,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400..800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="redesign.css">
 </head>
@@ -49,13 +49,21 @@
 </nav>
 <main>
 <header class="hero" id="top">
-  <div class="universe" id="universe">
-    <div class="nebula" aria-hidden="true"></div>
-    <canvas id="starfield" tabindex="0" role="img" aria-label="An interactive constellation. Drag horizontally or use the arrow keys to rotate.">An abstract constellation of points orbiting a luminous center.</canvas>
-    <h1 class="hero-name"><span>Ayman</span><span>Omara</span></h1>
-    <p class="hero-kicker">MOBILE ENGINEER &amp; PRODUCT MAKER</p>
-    <div class="hero-baseline"><span>Cairo, Egypt · Working everywhere</span><a href="#introduction">See my work <span>↓</span></a><button id="motion" aria-label="Pause constellation animation" aria-pressed="false" hidden>Ⅱ</button></div>
+  <div class="hero-text wrap">
+    <h1 class="hero-name"><span>Ayman</span> <span>Omara</span></h1>
+    <div class="hero-line"><p class="hero-kicker">Mobile engineer &amp; product maker</p><p>Cairo, Egypt · Working everywhere</p><a class="btn primary" href="#projects">See my work <span aria-hidden="true">↓</span></a></div>
   </div>
+  <div class="reel" aria-hidden="true"><div class="reel-track" id="reel">
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/kept/home.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/wirdi/home.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/adaptive-liquid-glass/controls-dark.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/kept/history.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/wirdi/prayer.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/adaptive-liquid-glass/lists-chips-progress-dark.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/kept/people.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="assets/wirdi/calendar.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+  </div></div>
+  <div class="reel-note"><span>Real screens from Kept, Wirdi and adaptive_liquid_glass</span><button id="motion" aria-label="Pause moving screens" data-pause="Pause moving screens" data-play="Play moving screens" hidden>Ⅱ</button></div>
 </header>
 <section class="introduction" id="introduction">
   <div class="reading-width reveal">
@@ -70,43 +78,35 @@
 <section id="projects">
   <div class="wrap work-head reveal"><h2>Work that had to pass review.</h2><p class="lead">Four projects in depth, then everything else I have shipped or built.</p></div>
   <article class="feat feat-nca" id="project-nca"><div class="wrap">
-    <div class="feat-text"><p class="feat-name">National Cybersecurity Authority (NCA)<span>Saudi Arabia · Government application · Flutter</span></p><h3>The app was tested before its backend existed.</h3><p>A .NET 8 mock API mirrored 33 production endpoints, so an eight-person team could build and test attendance, leaves and visits early. I was the top contributor.</p>
-      <dl class="nums"><div><dd><bdi dir="ltr">33</bdi></dd><dt>endpoints mocked</dt></div><div><dd><bdi dir="ltr">45%</bdi></dd><dt>of 550+ commits</dt></div></dl>
-      <div class="feat-links"><a class="btn primary" href="work/nca.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
-    <figure><div class="project-art gov-art" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">صباح الخير، سارة</div>
-          <div class="ph-clock"><b>08:42</b><small>الأحد ١٤ ربيع الأول</small></div>
-          <div class="ph-cta">تسجيل الحضور</div>
-          <div class="ph-row"><i></i>طلب إجازة</div><div class="ph-row"><i></i>زيارة ميدانية</div><div class="ph-row"><i></i>كتالوج الخدمات</div>
-        </div></div></div><figcaption>Illustrative mockup. The client UI is under NDA.</figcaption></figure>
+    <div class="steps">
+      <div class="step"><p class="feat-name">National Cybersecurity Authority (NCA)<span>Saudi Arabia · Government application · Flutter</span></p><h3>The app was tested before its backend existed.</h3><p>The backend wasn’t ready, so I built a mock API and the app kept moving.</p></div>
+      <div class="step"><p class="big"><bdi dir="ltr">33</bdi></p><p>production endpoints, mirrored in a .NET 8 mock API. An eight-person team could build and test attendance, leaves and visits early.</p></div>
+      <div class="step"><p class="big"><bdi dir="ltr">45%</bdi></p><p>of 550+ commits. I was the top contributor to an app with Azure AD sign-in, attendance, leaves, visits and service catalogs.</p><div class="feat-links"><a class="btn primary" href="work/nca.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
+    </div>
+    <figure class="pin"><div class="phone" aria-hidden="true"><div class="phone-screen on" dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-greet">صباح الخير، سارة</div><div class="ph-clock"><b>08:42</b><small>الأحد ١٤ ربيع الأول</small></div><div class="ph-cta">تسجيل الحضور</div><div class="ph-row"><i></i>طلب إجازة</div><div class="ph-row"><i></i>زيارة ميدانية</div><div class="ph-row"><i></i>كتالوج الخدمات</div><div class="ph-row"><i></i>زياراتي القادمة</div></div><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">طلب إجازة</div><div class="ph-field">النوع<b>سنوية</b></div><div class="ph-field">من<b>٢٢ سبتمبر</b></div><div class="ph-field">إلى<b>٢٦ سبتمبر</b></div><div class="ph-field">الرصيد<b>١٨ يومًا</b></div><div class="ph-field">البديل<b>نورة</b></div><div class="ph-field">المرفقات<b>١</b></div><div class="ph-cta">إرسال الطلب</div><div class="ph-row"><i></i>إجازاتي السابقة</div></div><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">كتالوج الخدمات</div><div class="ph-grid"><div class="ph-tile"><i></i><span>شهادة راتب</span></div><div class="ph-tile"><i></i><span>تصريح زيارة</span></div><div class="ph-tile"><i></i><span>دعم تقني</span></div><div class="ph-tile"><i></i><span>طلب عهدة</span></div><div class="ph-tile"><i></i><span>حجز قاعة</span></div><div class="ph-tile"><i></i><span>بطاقة عمل</span></div></div><div class="ph-row"><i></i>طلباتي</div></div></div><figcaption>Illustrative mockups. The client UI is under NDA.</figcaption></figure>
   </div></article>
   <article class="feat feat-felousy" id="project-felousy"><div class="wrap">
-    <div class="feat-text"><p class="feat-name">Felousy<span>Smart investment platform · iOS &amp; Android</span></p><h3>Every penetration-test finding, fixed.</h3><p>An investment app with eKYC, funds and a wallet, behind SSL pinning, AES-GCM payload encryption and runtime protection. I led delivery as primary developer.</p>
+    <p class="feat-name">Felousy<span>Smart investment platform · iOS &amp; Android</span></p>
+    <h3>Every <span class="nb">penetration-test</span> finding, fixed.</h3>
+    <figure><div class="trio" aria-hidden="true"><div class="phone "><div class="phone-screen " dir="ltr" lang="en"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">Verify identity</div><div class="ph-steps"><i class="on"></i><i class="on"></i><i></i></div><div class="ph-face">Liveness<br>selfie</div><div class="ph-greet">Hold still and look at the camera</div><div class="ph-cta">Continue</div></div></div><div class="phone "><div class="phone-screen " dir="ltr" lang="en"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-greet">Portfolio value</div><div class="ph-value"><b>EGP 248,300</b><small>▲ 4.2% this month</small></div><svg class="ph-chart" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6" /><path class="fill" d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6 V40 H0Z" /></svg><div class="ph-row"><i></i>Money market fund<em>+1.1%</em></div><div class="ph-row"><i></i>Equity fund<em>+6.8%</em></div><div class="ph-row"><i></i>Wallet<em>12,450</em></div></div></div><div class="phone "><div class="phone-screen " dir="ltr" lang="en"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">Wallet</div><div class="ph-value"><b>EGP 12,450</b><small>Available balance</small></div><div class="ph-cta">Deposit</div><div class="ph-row"><i></i>Withdrawal<em>−2,000</em></div><div class="ph-row"><i></i>Fund order<em>−5,000</em></div><div class="ph-row"><i></i>Deposit<em>+10,000</em></div></div></div></div></figure>
+    <div class="feat-text"><p>An investment app with eKYC, funds and a wallet, behind SSL pinning, AES-GCM payload encryption and runtime protection. I led delivery as primary developer.</p>
       <dl class="nums"><div><dd><bdi dir="ltr">580</bdi></dd><dt>unit tests</dt></div><div><dd><bdi dir="ltr">75</bdi></dd><dt>API endpoints</dt></div><div><dd><bdi dir="ltr">14</bdi></dd><dt>feature modules</dt></div></dl>
-      <div class="feat-links"><a class="btn primary" href="work/felousy.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
-    <figure><div class="project-art hr-art" aria-hidden="true"><div class="phone phone-art"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">Portfolio value</div>
-          <div class="ph-value"><b>EGP 248,300</b><small>▲ 4.2% this month</small></div>
-          <svg class="ph-chart" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6" /><path class="fill" d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6 V40 H0Z" /></svg>
-          <div class="ph-row"><i></i>Money market fund<em>+1.1%</em></div><div class="ph-row"><i></i>Equity fund<em>+6.8%</em></div><div class="ph-row"><i></i>Wallet<em>12,450</em></div>
-        </div></div></div><figcaption>Illustrative mockup. The client UI is under NDA.</figcaption></figure>
+      <div class="feat-links"><a class="btn primary" href="work/felousy.html">Read the case study <span aria-hidden="true">→</span></a></div><p class="note">Illustrative mockups. The client UI is under NDA.</p></div>
   </div></article>
   <article class="feat feat-madar" id="project-madar"><div class="wrap">
+    <figure aria-hidden="true"><div class="plane"><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-greet">مرحبًا، أحمد</div><div class="ph-title">خدماتي</div><div class="ph-grid"><div class="ph-tile"><i></i><span>الحضور</span></div><div class="ph-tile"><i></i><span>الإجازات</span></div><div class="ph-tile"><i></i><span>العمل الإضافي</span></div><div class="ph-tile"><i></i><span>المهام الرسمية</span></div></div><div class="ph-row"><i></i>طلباتي<em>٣</em></div><div class="ph-row"><i></i>الإشعارات<em>٥</em></div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">رصيد الإجازات</div><div class="ph-field">سنوية<b>١٨ / ٣٠</b></div><div class="ph-bar" style="--w:60%"><i></i></div><div class="ph-field">مرضية<b>٤ / ١٠</b></div><div class="ph-bar" style="--w:40%"><i></i></div><div class="ph-field">طارئة<b>١ / ٥</b></div><div class="ph-bar" style="--w:20%"><i></i></div><div class="ph-cta">طلب إجازة جديدة</div><div class="ph-row"><i></i>طلباتي السابقة</div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">سجل الحضور</div><div class="ph-row"><i></i>الأحد<em>08:02</em></div><div class="ph-row"><i></i>الاثنين<em>07:58</em></div><div class="ph-row"><i></i>الثلاثاء<em>08:11</em></div><div class="ph-row"><i></i>الأربعاء<em>08:00</em></div><div class="ph-row"><i></i>الخميس<em>08:05</em></div><div class="ph-row"><i></i>الأحد<em>07:55</em></div><div class="ph-row"><i></i>الاثنين<em>08:04</em></div><div class="ph-cta">طلب تصحيح</div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">العمل الإضافي</div><div class="ph-field">التاريخ<b>٣ أكتوبر</b></div><div class="ph-field">الساعات<b>٣</b></div><div class="ph-field">السبب<b>إقفال شهري</b></div><div class="ph-cta">إرسال</div><div class="ph-row"><i></i>طلب سابق<em>٢</em></div><div class="ph-row"><i></i>طلب سابق<em>٤</em></div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">التدريب</div><div class="ph-row"><i></i>السلامة المهنية</div><div class="ph-row"><i></i>مهارات العرض</div><div class="ph-row"><i></i>إدارة الوقت</div><div class="ph-row"><i></i>خدمة العملاء</div><div class="ph-cta">تسجيل</div><div class="ph-row"><i></i>دوراتي<em>٢</em></div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">الشهادات</div><div class="ph-grid"><div class="ph-tile"><i></i><span>تعريف بالراتب</span></div><div class="ph-tile"><i></i><span>شهادة خبرة</span></div></div><div class="ph-row"><i></i>قيد الإصدار<em>١</em></div><div class="ph-cta">طلب شهادة</div><div class="ph-row"><i></i>تعريف بالراتب</div><div class="ph-row"><i></i>شهادة خبرة</div></div></div></div></figure>
     <div class="feat-text"><p class="feat-name">Madar HR Self-Service<span>Enterprise HR · Flutter rewrite</span></p><h3>An unmaintainable HR app, rebuilt from zero.</h3><p>I led the Flutter rewrite as primary developer: one architecture across every module, in Arabic and English, with biometric login and root detection.</p>
-      <dl class="nums"><div><dd><bdi dir="ltr">100+</bdi></dd><dt>screens</dt></div><div><dd><bdi dir="ltr">157</bdi></dd><dt>API endpoints</dt></div><div><dd><bdi dir="ltr">17</bdi></dd><dt>modules</dt></div></dl>
-      <div class="feat-links"><a class="btn primary" href="work/madar.html">Read the case study <span aria-hidden="true">→</span></a></div></div>
-    <figure><div class="project-art art-mini art-violet" style="--tilt:5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">مرحبًا، أحمد</div><div class="ph-title">خدماتي</div><div class="ph-grid"><div class="ph-tile"><i></i><span>الحضور</span></div><div class="ph-tile"><i></i><span>الإجازات</span></div><div class="ph-tile"><i></i><span>العمل الإضافي</span></div><div class="ph-tile"><i></i><span>المهام الرسمية</span></div></div><div class="ph-row"><i></i>طلباتي<em>٣</em></div>
-        </div></div></div><figcaption>Illustrative mockup.</figcaption></figure>
+      <dl class="nums"><div><dd><bdi dir="ltr">17</bdi></dd><dt>modules</dt></div><div><dd><bdi dir="ltr">100+</bdi></dd><dt>screens</dt></div><div><dd><bdi dir="ltr">157</bdi></dd><dt>API endpoints</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="work/madar.html">Read the case study <span aria-hidden="true">→</span></a></div><p class="note">Illustrative mockups.</p></div>
   </div></article>
   <article class="feat feat-kept" id="project-kept"><div class="wrap">
-    <div class="feat-text"><p class="feat-name">Kept<span>Product · Mac · iPhone · Android · Windows</span></p><h3>Copy on one device. Paste on another.</h3><p>My own clipboard product: native apps, a shared Swift package, the account and relay service, and the website. On the App Store for Mac and iPhone.</p>
-      <dl class="nums"><div><dd><bdi dir="ltr">4</bdi></dd><dt>platforms</dt></div><div><dd><bdi dir="ltr">7</bdi></dd><dt>languages</dt></div></dl>
+    <p class="feat-name">Kept<span>Product · Mac · iPhone · Android · Windows</span></p>
+    <h3>Copy on one device. Paste on another.</h3>
+    <img class="mac-panel" src="assets/kept/panel.webp" alt="Kept panel on the Mac" width="1600" height="347" loading="lazy" decoding="async">
+    <div class="feat-text"><p>My own clipboard product: native apps, a shared Swift package, the account and relay service, and the website. On the App Store for Mac and iPhone.</p><p class="note">Real app screenshots, demo data.</p></div>
+    <figure><div class="phone phone-shot"><div class="phone-screen"><img src="assets/kept/home.webp" alt="Kept home screen on iPhone" width="600" height="1304" loading="lazy" decoding="async"></div></div></figure>
+    <div class="feat-side"><dl class="nums"><div><dd><bdi dir="ltr">4</bdi></dd><dt>platforms</dt></div><div><dd><bdi dir="ltr">7</bdi></dd><dt>languages</dt></div></dl>
       <div class="feat-links"><a class="btn primary" href="work/kept.html">Read the case study <span aria-hidden="true">→</span></a><a href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">App Store ↗</a><a href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↗</a></div></div>
-    <figure><div class="project-art art-mini art-violet"><img class="mac-panel" src="assets/kept/panel.webp" alt="Kept panel on the Mac" loading="lazy" decoding="async"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="assets/kept/home.webp" alt="" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>Real app screenshot, demo data.</figcaption></figure>
   </div></article>
   <div class="wrap index">
     <div class="index-head"><h2>More projects</h2><div class="filters" id="filters"><button class="filter active" data-f="all">All</button><button class="filter" data-f="gov">GovTech</button><button class="filter" data-f="flutter">Flutter</button><button class="filter" data-f="native">Native iOS / Android</button><button class="filter" data-f="fullstack">Full-stack</button></div></div>
@@ -336,6 +336,5 @@
 
 <script src="redesign.js" defer></script>
 <script src="script.js" defer></script>
-<script src="universe.js" defer></script>
 </body>
 </html>

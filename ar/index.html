@@ -18,7 +18,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400..800&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../redesign.css">
 </head>
@@ -42,13 +42,21 @@
 </nav>
 <main>
 <header class="hero" id="top">
-  <div class="universe" id="universe">
-    <div class="nebula" aria-hidden="true"></div>
-    <canvas id="starfield" tabindex="0" role="img" aria-label="مجرّة تفاعلية. اسحب أفقيًا أو استخدم مفاتيح الأسهم لتدويرها.">مجموعة نجمية مجرّدة تدور حول مركز مضيء.</canvas>
-    <h1 class="hero-name"><span>أيمن</span><span>عمارة</span></h1>
-    <p class="hero-kicker">مهندس تطبيقات جوال وصانع منتجات</p>
-    <div class="hero-baseline"><span>القاهرة، مصر · أعمل مع الجميع أينما كانوا</span><a href="#introduction">شاهد أعمالي <span>↓</span></a><button id="motion" aria-label="إيقاف حركة المجرّة" aria-pressed="false" hidden>Ⅱ</button></div>
+  <div class="hero-text wrap">
+    <h1 class="hero-name"><span>أيمن</span> <span>عمارة</span></h1>
+    <div class="hero-line"><p class="hero-kicker">مهندس تطبيقات جوال وصانع منتجات</p><p>القاهرة، مصر · أعمل مع الجميع أينما كانوا</p><a class="btn primary" href="#projects">شاهد أعمالي <span aria-hidden="true">↓</span></a></div>
   </div>
+  <div class="reel" aria-hidden="true"><div class="reel-track" id="reel">
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/home.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/wirdi/home.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/adaptive-liquid-glass/controls-dark.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/history.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/wirdi/prayer.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/adaptive-liquid-glass/lists-chips-progress-dark.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/people.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+    <div class="phone phone-shot"><div class="phone-screen"><img src="../assets/wirdi/calendar.webp" alt="" width="600" height="1304" decoding="async"></div></div>
+  </div></div>
+  <div class="reel-note"><span>شاشات حقيقية من <bdi>Kept</bdi> و<bdi>Wirdi</bdi> و<bdi>adaptive_liquid_glass</bdi></span><button id="motion" aria-label="إيقاف حركة الشاشات" data-pause="إيقاف حركة الشاشات" data-play="تشغيل حركة الشاشات" hidden>Ⅱ</button></div>
 </header>
 <section class="introduction" id="introduction">
   <div class="reading-width reveal">
@@ -63,43 +71,35 @@
 <section id="projects">
   <div class="wrap work-head reveal"><h2>أعمال كان عليها اجتياز المراجعة.</h2><p class="lead">أربعة مشاريع بالتفصيل، ثم بقية ما أطلقته أو بنيته.</p></div>
   <article class="feat feat-nca" id="project-nca"><div class="wrap">
-    <div class="feat-text"><p class="feat-name">الهيئة الوطنية للأمن السيبراني (NCA)<span>السعودية · تطبيق حكومي · Flutter</span></p><h3>اختُبر التطبيق قبل أن توجد واجهته الخلفية.</h3><p>واجهة API وهمية بـ <bdi>.NET 8</bdi> تحاكي 33 نقطة نهاية من بيئة الإنتاج، فتمكّن فريق من ثمانية أشخاص من بناء الحضور والإجازات والزيارات واختبارها مبكرًا. كنت أكبر مساهم في الفريق.</p>
-      <dl class="nums"><div><dd><bdi dir="ltr">33</bdi></dd><dt>نقطة نهاية محاكاة</dt></div><div><dd><bdi dir="ltr">45%</bdi></dd><dt>من أكثر من 550 commit</dt></div></dl>
-      <div class="feat-links"><a class="btn primary" href="../work/nca.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
-    <figure><div class="project-art gov-art" aria-hidden="true"><div class="phone phone-art"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">صباح الخير، سارة</div>
-          <div class="ph-clock"><b>08:42</b><small>الأحد ١٤ ربيع الأول</small></div>
-          <div class="ph-cta">تسجيل الحضور</div>
-          <div class="ph-row"><i></i>طلب إجازة</div><div class="ph-row"><i></i>زيارة ميدانية</div><div class="ph-row"><i></i>كتالوج الخدمات</div>
-        </div></div></div><figcaption>نموذج توضيحي. واجهة العميل محمية باتفاقية عدم إفصاح.</figcaption></figure>
+    <div class="steps">
+      <div class="step"><p class="feat-name">الهيئة الوطنية للأمن السيبراني (NCA)<span>السعودية · تطبيق حكومي · Flutter</span></p><h3>اختُبر التطبيق قبل أن توجد واجهته الخلفية.</h3><p>لم تكن الواجهة الخلفية جاهزة، فبنيت واجهة API وهمية ليستمر العمل على التطبيق.</p></div>
+      <div class="step"><p class="big"><bdi dir="ltr">33</bdi></p><p>نقطة نهاية من بيئة الإنتاج تحاكيها واجهة API وهمية بـ <bdi dir="ltr">.NET 8</bdi>، فتمكّن فريق من ثمانية أشخاص من بناء الحضور والإجازات والزيارات واختبارها مبكرًا.</p></div>
+      <div class="step"><p class="big"><bdi dir="ltr">45%</bdi></p><p>من أكثر من 550 commit. كنت أكبر مساهم في تطبيق يضم تسجيل الدخول عبر Azure AD والحضور والإجازات والزيارات وكتالوج الخدمات.</p><div class="feat-links"><a class="btn primary" href="../work/nca.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
+    </div>
+    <figure class="pin"><div class="phone" aria-hidden="true"><div class="phone-screen on" dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-greet">صباح الخير، سارة</div><div class="ph-clock"><b>08:42</b><small>الأحد ١٤ ربيع الأول</small></div><div class="ph-cta">تسجيل الحضور</div><div class="ph-row"><i></i>طلب إجازة</div><div class="ph-row"><i></i>زيارة ميدانية</div><div class="ph-row"><i></i>كتالوج الخدمات</div><div class="ph-row"><i></i>زياراتي القادمة</div></div><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">طلب إجازة</div><div class="ph-field">النوع<b>سنوية</b></div><div class="ph-field">من<b>٢٢ سبتمبر</b></div><div class="ph-field">إلى<b>٢٦ سبتمبر</b></div><div class="ph-field">الرصيد<b>١٨ يومًا</b></div><div class="ph-field">البديل<b>نورة</b></div><div class="ph-field">المرفقات<b>١</b></div><div class="ph-cta">إرسال الطلب</div><div class="ph-row"><i></i>إجازاتي السابقة</div></div><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">كتالوج الخدمات</div><div class="ph-grid"><div class="ph-tile"><i></i><span>شهادة راتب</span></div><div class="ph-tile"><i></i><span>تصريح زيارة</span></div><div class="ph-tile"><i></i><span>دعم تقني</span></div><div class="ph-tile"><i></i><span>طلب عهدة</span></div><div class="ph-tile"><i></i><span>حجز قاعة</span></div><div class="ph-tile"><i></i><span>بطاقة عمل</span></div></div><div class="ph-row"><i></i>طلباتي</div></div></div><figcaption>نماذج توضيحية. واجهة العميل محمية باتفاقية عدم إفصاح.</figcaption></figure>
   </div></article>
   <article class="feat feat-felousy" id="project-felousy"><div class="wrap">
-    <div class="feat-text"><p class="feat-name">فلوسي (Felousy)<span>منصة استثمار ذكية · iOS وأندرويد</span></p><h3>عولجت كل ملاحظات اختبار الاختراق.</h3><p>تطبيق استثمار يضم التحقق الإلكتروني من الهوية والصناديق والمحفظة، مع تثبيت شهادات SSL وتشفير البيانات بـ AES-GCM وحماية وقت التشغيل. قدت التسليم كمطوّر رئيسي.</p>
+    <p class="feat-name">فلوسي (Felousy)<span>منصة استثمار ذكية · iOS وأندرويد</span></p>
+    <h3>عولجت كل ملاحظات اختبار الاختراق.</h3>
+    <figure><div class="trio" aria-hidden="true"><div class="phone "><div class="phone-screen " dir="ltr" lang="en"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">Verify identity</div><div class="ph-steps"><i class="on"></i><i class="on"></i><i></i></div><div class="ph-face">Liveness<br>selfie</div><div class="ph-greet">Hold still and look at the camera</div><div class="ph-cta">Continue</div></div></div><div class="phone "><div class="phone-screen " dir="ltr" lang="en"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-greet">Portfolio value</div><div class="ph-value"><b>EGP 248,300</b><small>▲ 4.2% this month</small></div><svg class="ph-chart" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6" /><path class="fill" d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6 V40 H0Z" /></svg><div class="ph-row"><i></i>Money market fund<em>+1.1%</em></div><div class="ph-row"><i></i>Equity fund<em>+6.8%</em></div><div class="ph-row"><i></i>Wallet<em>12,450</em></div></div></div><div class="phone "><div class="phone-screen " dir="ltr" lang="en"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">Wallet</div><div class="ph-value"><b>EGP 12,450</b><small>Available balance</small></div><div class="ph-cta">Deposit</div><div class="ph-row"><i></i>Withdrawal<em>−2,000</em></div><div class="ph-row"><i></i>Fund order<em>−5,000</em></div><div class="ph-row"><i></i>Deposit<em>+10,000</em></div></div></div></div></figure>
+    <div class="feat-text"><p>تطبيق استثمار يضم التحقق الإلكتروني من الهوية والصناديق والمحفظة، مع تثبيت شهادات SSL وتشفير البيانات بـ AES-GCM وحماية وقت التشغيل. قدت التسليم كمطوّر رئيسي.</p>
       <dl class="nums"><div><dd><bdi dir="ltr">580</bdi></dd><dt>اختبار وحدة</dt></div><div><dd><bdi dir="ltr">75</bdi></dd><dt>نقطة نهاية API</dt></div><div><dd><bdi dir="ltr">14</bdi></dd><dt>وحدة وظيفية</dt></div></dl>
-      <div class="feat-links"><a class="btn primary" href="../work/felousy.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
-    <figure><div class="project-art hr-art" aria-hidden="true"><div class="phone phone-art" dir="ltr" lang="en"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">Portfolio value</div>
-          <div class="ph-value"><b>EGP 248,300</b><small>▲ 4.2% this month</small></div>
-          <svg class="ph-chart" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6" /><path class="fill" d="M0 34 L12 30 L22 32 L34 24 L46 26 L58 17 L70 19 L82 10 L100 6 V40 H0Z" /></svg>
-          <div class="ph-row"><i></i>Money market fund<em>+1.1%</em></div><div class="ph-row"><i></i>Equity fund<em>+6.8%</em></div><div class="ph-row"><i></i>Wallet<em>12,450</em></div>
-        </div></div></div><figcaption>نموذج توضيحي. واجهة العميل محمية باتفاقية عدم إفصاح.</figcaption></figure>
+      <div class="feat-links"><a class="btn primary" href="../work/felousy.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div><p class="note">نماذج توضيحية. واجهة العميل محمية باتفاقية عدم إفصاح.</p></div>
   </div></article>
   <article class="feat feat-madar" id="project-madar"><div class="wrap">
+    <figure aria-hidden="true"><div class="plane"><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-greet">مرحبًا، أحمد</div><div class="ph-title">خدماتي</div><div class="ph-grid"><div class="ph-tile"><i></i><span>الحضور</span></div><div class="ph-tile"><i></i><span>الإجازات</span></div><div class="ph-tile"><i></i><span>العمل الإضافي</span></div><div class="ph-tile"><i></i><span>المهام الرسمية</span></div></div><div class="ph-row"><i></i>طلباتي<em>٣</em></div><div class="ph-row"><i></i>الإشعارات<em>٥</em></div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">رصيد الإجازات</div><div class="ph-field">سنوية<b>١٨ / ٣٠</b></div><div class="ph-bar" style="--w:60%"><i></i></div><div class="ph-field">مرضية<b>٤ / ١٠</b></div><div class="ph-bar" style="--w:40%"><i></i></div><div class="ph-field">طارئة<b>١ / ٥</b></div><div class="ph-bar" style="--w:20%"><i></i></div><div class="ph-cta">طلب إجازة جديدة</div><div class="ph-row"><i></i>طلباتي السابقة</div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">سجل الحضور</div><div class="ph-row"><i></i>الأحد<em>08:02</em></div><div class="ph-row"><i></i>الاثنين<em>07:58</em></div><div class="ph-row"><i></i>الثلاثاء<em>08:11</em></div><div class="ph-row"><i></i>الأربعاء<em>08:00</em></div><div class="ph-row"><i></i>الخميس<em>08:05</em></div><div class="ph-row"><i></i>الأحد<em>07:55</em></div><div class="ph-row"><i></i>الاثنين<em>08:04</em></div><div class="ph-cta">طلب تصحيح</div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">العمل الإضافي</div><div class="ph-field">التاريخ<b>٣ أكتوبر</b></div><div class="ph-field">الساعات<b>٣</b></div><div class="ph-field">السبب<b>إقفال شهري</b></div><div class="ph-cta">إرسال</div><div class="ph-row"><i></i>طلب سابق<em>٢</em></div><div class="ph-row"><i></i>طلب سابق<em>٤</em></div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">التدريب</div><div class="ph-row"><i></i>السلامة المهنية</div><div class="ph-row"><i></i>مهارات العرض</div><div class="ph-row"><i></i>إدارة الوقت</div><div class="ph-row"><i></i>خدمة العملاء</div><div class="ph-cta">تسجيل</div><div class="ph-row"><i></i>دوراتي<em>٢</em></div></div></div><div class="phone "><div class="phone-screen " dir="rtl" lang="ar"><div class="ph-status"><span>9:41</span><span>●●●</span></div><div class="ph-title">الشهادات</div><div class="ph-grid"><div class="ph-tile"><i></i><span>تعريف بالراتب</span></div><div class="ph-tile"><i></i><span>شهادة خبرة</span></div></div><div class="ph-row"><i></i>قيد الإصدار<em>١</em></div><div class="ph-cta">طلب شهادة</div><div class="ph-row"><i></i>تعريف بالراتب</div><div class="ph-row"><i></i>شهادة خبرة</div></div></div></div></figure>
     <div class="feat-text"><p class="feat-name">مدار للخدمة الذاتية للموارد البشرية<span>موارد بشرية للمؤسسات · إعادة بناء بـ Flutter</span></p><h3>تطبيق موارد بشرية تعذّرت صيانته، أُعيد بناؤه من الصفر.</h3><p>قدت إعادة البناء بـ Flutter كمطوّر رئيسي: معمارية واحدة لكل الوحدات، بالعربية والإنجليزية، مع تسجيل الدخول بالبصمة وكشف كسر حماية الجهاز.</p>
-      <dl class="nums"><div><dd><bdi dir="ltr">100+</bdi></dd><dt>شاشة</dt></div><div><dd><bdi dir="ltr">157</bdi></dd><dt>نقطة نهاية API</dt></div><div><dd><bdi dir="ltr">17</bdi></dd><dt>وحدة</dt></div></dl>
-      <div class="feat-links"><a class="btn primary" href="../work/madar.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div></div>
-    <figure><div class="project-art art-mini art-violet" style="--tilt:5deg" aria-hidden="true"><div class="phone phone-art" dir="rtl" lang="ar"><div class="phone-screen">
-          <div class="ph-status"><span>9:41</span><span>●●●</span></div>
-          <div class="ph-greet">مرحبًا، أحمد</div><div class="ph-title">خدماتي</div><div class="ph-grid"><div class="ph-tile"><i></i><span>الحضور</span></div><div class="ph-tile"><i></i><span>الإجازات</span></div><div class="ph-tile"><i></i><span>العمل الإضافي</span></div><div class="ph-tile"><i></i><span>المهام الرسمية</span></div></div><div class="ph-row"><i></i>طلباتي<em>٣</em></div>
-        </div></div></div><figcaption>نموذج توضيحي.</figcaption></figure>
+      <dl class="nums"><div><dd><bdi dir="ltr">17</bdi></dd><dt>وحدة</dt></div><div><dd><bdi dir="ltr">100+</bdi></dd><dt>شاشة</dt></div><div><dd><bdi dir="ltr">157</bdi></dd><dt>نقطة نهاية API</dt></div></dl>
+      <div class="feat-links"><a class="btn primary" href="../work/madar.html">اقرأ دراسة الحالة (بالإنجليزية) <span aria-hidden="true">←</span></a></div><p class="note">نماذج توضيحية.</p></div>
   </div></article>
   <article class="feat feat-kept" id="project-kept"><div class="wrap">
-    <div class="feat-text"><p class="feat-name">Kept<span>منتج · Mac · iPhone · أندرويد · Windows</span></p><h3>انسخ على جهاز، والصق على آخر.</h3><p>منتجي الخاص للحافظة: تطبيقات أصلية، وحزمة Swift مشتركة، وخدمة الحسابات والترحيل، والموقع. متاح على App Store للـ Mac والـ iPhone.</p>
-      <dl class="nums"><div><dd><bdi dir="ltr">4</bdi></dd><dt>منصات</dt></div><div><dd><bdi dir="ltr">7</bdi></dd><dt>لغات</dt></div></dl>
+    <p class="feat-name">Kept<span>منتج · Mac · iPhone · أندرويد · Windows</span></p>
+    <h3>انسخ على جهاز، والصق على آخر.</h3>
+    <img class="mac-panel" src="../assets/kept/panel.webp" alt="لوحة Kept على الـ Mac" width="1600" height="347" loading="lazy" decoding="async">
+    <div class="feat-text"><p>منتجي الخاص للحافظة: تطبيقات أصلية، وحزمة Swift مشتركة، وخدمة الحسابات والترحيل، والموقع. متاح على App Store للـ Mac والـ iPhone.</p><p class="note">لقطات حقيقية من التطبيق ببيانات تجريبية.</p></div>
+    <figure><div class="phone phone-shot"><div class="phone-screen"><img src="../assets/kept/home.webp" alt="الشاشة الرئيسية لتطبيق Kept على iPhone" width="600" height="1304" loading="lazy" decoding="async"></div></div></figure>
+    <div class="feat-side"><dl class="nums"><div><dd><bdi dir="ltr">4</bdi></dd><dt>منصات</dt></div><div><dd><bdi dir="ltr">7</bdi></dd><dt>لغات</dt></div></dl>
       <div class="feat-links"><a class="btn primary" href="work/kept.html">اقرأ دراسة الحالة <span aria-hidden="true">←</span></a><a href="https://apps.apple.com/app/id6818530172" target="_blank" rel="noopener">App Store ↖</a><a href="https://keptclipboard.com" target="_blank" rel="noopener">keptclipboard.com ↖</a></div></div>
-    <figure><div class="project-art art-mini art-violet"><img class="mac-panel" src="../assets/kept/panel.webp" alt="لوحة Kept على الـ Mac" loading="lazy" decoding="async"><div class="phone phone-art phone-shot"><div class="phone-screen"><img src="../assets/kept/home.webp" alt="" width="600" height="1304" loading="lazy" decoding="async"></div></div></div><figcaption>لقطة حقيقية من التطبيق ببيانات تجريبية.</figcaption></figure>
   </div></article>
   <div class="wrap index">
     <div class="index-head"><h2>مشاريع أخرى</h2><div class="filters" id="filters"><button class="filter active" data-f="all">الكل</button><button class="filter" data-f="gov">حكومي</button><button class="filter" data-f="flutter">Flutter</button><button class="filter" data-f="native">iOS / أندرويد أصلي</button><button class="filter" data-f="fullstack">متكامل (Full-stack)</button></div></div>
@@ -329,6 +329,5 @@
 
 <script src="../redesign.js" defer></script>
 <script src="../script.js" defer></script>
-<script src="../universe.js" defer></script>
 </body>
 </html>
