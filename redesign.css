@@ -1,5 +1,5 @@
 /* Loaded after styles.css, home pages only. Each project is its own flat colour field. */
-:root{--ink:#0c0c0e;--paper:#f5f3f0;--signal:#ff5a1f;--accent-soft:#ff8a5c;--text:#f5f3f0;
+:root{--ink:#0c0c0e;--paper:#f5f3f0;--signal:#f4d77e;--accent-soft:#f4d77e;--text:#f5f3f0;
 --body:'IBM Plex Sans Arabic',system-ui,sans-serif;--display:'Bricolage Grotesque','Alexandria',sans-serif;--mono:ui-monospace,Menlo,monospace}
 html[lang="ar"]{--display:'Alexandria','IBM Plex Sans Arabic',sans-serif}
 html[lang] body{font-family:var(--body);background:var(--ink)}
@@ -78,7 +78,7 @@ html[lang] .introduction .reading-width{max-width:var(--max);padding-inline:40px
 figure{margin:0}
 
 /* NCA: the phone stays, its screens change */
-.feat-nca{--f:#1d3bff;--c:#fff}
+.feat-nca{--f:#56142f;--c:#ffe9ec}
 .feat-nca .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,120px)}
 .step{min-height:92svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .step:last-child{min-height:calc(100svh - 76px)}
@@ -90,13 +90,13 @@ figure{margin:0}
 .pin .phone{overflow:hidden}
 .pin .phone-screen.on{translate:0 0;visibility:visible;transition-delay:0s}
 .pin .phone-screen.past{--from:1}
-.feat-nca .phone-screen{background:#f3f6ff;color:#0b1437}
-.feat-nca .ph-greet,.feat-nca .ph-clock small,.feat-nca .ph-field{color:#4a5682}
-.feat-nca .ph-clock{border-color:#1d3bff;box-shadow:none;background:#fff}
+.feat-nca .phone-screen{background:#fff5f4;color:#33091a}
+.feat-nca .ph-greet,.feat-nca .ph-clock small,.feat-nca .ph-field{color:#805465}
+.feat-nca .ph-clock{border-color:#56142f;box-shadow:none;background:#fff}
 .feat-nca .ph-row,.feat-nca .ph-tile{background:#fff}
-.feat-nca .ph-field{border-color:#cdd6f5}.feat-nca .ph-field b{color:#0b1437}
-.feat-nca .ph-cta{background:#1d3bff;color:#fff}
-.feat-nca :is(.ph-row,.ph-tile) i{background:#1d3bff}
+.feat-nca .ph-field{border-color:#ecd0d5}.feat-nca .ph-field b{color:#33091a}
+.feat-nca .ph-cta{background:#56142f;color:#fff}
+.feat-nca :is(.ph-row,.ph-tile) i{background:#56142f}
 
 /* Felousy: poster headline over three screens */
 .feat-felousy{--f:#dccbff;--c:#200a40}
@@ -211,7 +211,7 @@ html[lang] .hero-name{font-size:25vw;line-height:.84}html[lang="ar"] .hero-name{
 .hero-line{flex-direction:column;align-items:flex-start;gap:4px}.hero .btn.primary{margin:14px 0 0}
 .reel-note{padding-inline:20px;bottom:16px;gap:12px}.reel-note span{font-size:12.5px;border-radius:14px}
 .feat-nca .wrap{display:flex;flex-direction:column-reverse;gap:0}
-.pin{top:76px;height:48svh;justify-content:flex-start;padding-top:18px;overflow:hidden;background:var(--f);z-index:1;margin-inline:-20px}
+.pin{top:60px;height:calc(48svh + 16px);justify-content:flex-start;padding-top:34px;overflow:hidden;background:var(--f);box-shadow:0 12px 14px var(--f);z-index:1;margin-inline:-20px}
 .pin .phone{--pw:min(56vw,230px);flex:none}
 .pin figcaption{position:absolute;bottom:0;inset-inline:0;margin:0;padding:26px 20px 8px;text-align:center;background:linear-gradient(transparent,var(--f) 55%)}
 .step{min-height:46svh;justify-content:flex-start;padding-block:28px 40px}
