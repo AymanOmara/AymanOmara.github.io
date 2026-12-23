@@ -35,7 +35,7 @@
     const mobile = width <= 760;
     const centerX = width / 2, centerY = height * (mobile ? .58 : .48);
     const zoom = motionPreference.matches ? 1 : 1 + scrollProgress * .6;
-    const radius = Math.min(width * (mobile ? .44 : .25), height * .36, 325) * zoom;
+    const radius = Math.min(width * (mobile ? .44 : .25), height * .36, 560) * zoom;
     for (const star of stars) {
       ctx.fillStyle = `rgba(178,213,255,${star.alpha*1.4})`;
       ctx.beginPath(); ctx.arc(star.x*width,star.y*height,star.size,0,Math.PI*2); ctx.fill();
